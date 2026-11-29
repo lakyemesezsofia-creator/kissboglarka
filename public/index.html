@@ -236,6 +236,15 @@ img.fx-img{scale:1.12;translate:0 var(--fx-py,0px);will-change:translate}
 :root[data-theme="dark"] .kbk-dep,:root[data-theme="dark"] .vgo{background:#4A3843;border-color:#5E4856;color:#F1E8E4}
 :root[data-theme="dark"] .kbk-dep{border-left-color:#D4AF6A}
 
+
+/* ===== Új szövegek: sötétlila dobozok ===== */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pbox{flex:1 1 320px;min-width:0;box-sizing:border-box;background:#4A2F3D;color:#FBF8F5;border-radius:18px;padding:30px 28px;border:1px solid #5E4256}
+.pbox h3{margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:23px;line-height:1.2;color:#FBF8F5}
+.pbox p{margin:0;font-size:17px;line-height:1.65;color:#F3E4E6}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pbox{background:#54384A;border-color:#6B4A5E}}
+:root[data-theme="dark"] .pbox{background:#54384A;border-color:#6B4A5E}
+
 /* ===== Videók és írások (új elrendezés) ===== */
 picture{display:block;line-height:0}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px 32px}
@@ -495,309 +504,133 @@ var SOON=true;
 <div id="progress" class="progress" aria-hidden="true"></div>
 <a id="stickyCta" class="btn btn-primary sticky-cta" href="#idopont">Időpontot kérek</a>
 <main id="page-fooldal" data-title="Kiss Boglárka – Főoldal" hidden>
-
-<!-- HERO -->
 <section style="display:flex;flex-wrap:wrap;align-items:stretch;max-width:1440px;margin:0 auto">
 <div style="flex:1 1 460px;box-sizing:border-box;padding:clamp(28px,4.5vw,64px) clamp(20px,4vw,56px) clamp(36px,4.5vw,64px) clamp(20px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:24px;min-width:0">
-<p style="margin:0;font-size:18px;font-weight:500;color:#6B5560" class="kc-c-mut">Kiss Boglárka – coach, kommunikációs szakember</p>
 <h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(44px,5.4vw,80px);line-height:1.04;letter-spacing:-0.02em">Mikor örültél utoljára?</h1>
 <p style="margin:0;font-size:20px;line-height:1.6;max-width:30em">Nem arra gondolok, hogy mikor végeztél mindennel.<br>Hanem arra, amikor egyszerűen jó volt a saját életedben lenni.</p>
 <p style="margin:0;font-size:17px;line-height:1.6;max-width:30em;color:#6B5560" class="kc-c-mut">Egyéni coachingot tartok nőknek, akik szeretnének tudatosabban dönteni a saját életükről.</p>
-<div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:4px">
-<a class="btn btn-primary" href="#idopont">Időpontot kérek</a>
-<a class="btn btn-ghost" href="#miben-segithetek">Miben segíthetek?</a>
-</div>
-<div style="display:flex;flex-wrap:wrap;gap:10px">
-<span class="chip">60 vagy 90 perces egyéni beszélgetések</span>
-<span class="chip">Nem kell előre több alkalom mellett elköteleződnöd</span>
-</div>
+<div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:4px"><a class="btn btn-primary" href="#idopont">Időpontot kérek</a></div>
 </div>
 <div class="hero-img-wrap" style="flex:1 1 560px;min-width:0;min-height:460px"><div class="hero-frame">
 <img data-img="hero" alt="Kiss Boglárka mosolyogva ül a kanapén" style="position:absolute;inset:0;width:100%;height:100%;z-index:1;object-fit:cover;object-position:50% 20%;display:block">
 <p class="hero-tag">Coach · kommunikációs szakember</p></div></div>
 </section>
 
-<!-- MAGADRA ISMERSZ -->
-<section style="max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,80px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:32px 64px;align-items:center">
-<div style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:18px">
-<h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(32px,3.8vw,52px);line-height:1.12;letter-spacing:-0.01em">Magadra ismersz?</h2>
-<p style="margin:0;font-size:19px;line-height:1.7;max-width:24em;color:#3F2E38" class="kc-c-body">Lehet, hogy egyszerűen túl régóta próbálsz mindennek és mindenkinek megfelelni.</p>
-</div>
-<div style="flex:1.7 1 520px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
-<div class="mini"><h3>Mindig mások az elsők</h3><p>Figyelsz arra, kinek mire van szüksége. Csak közben egyre ritkábban kérdezed meg magadtól: én hogy vagyok?</p></div>
-<div class="mini"><h3>Nehezen mondasz nemet</h3><p>Inkább bevállalod. Megoldod. Elintézed. Aztán egyszer csak azt érzed: már megint túl sok.</p></div>
-<div class="mini"><h3>Nem tudod, mire vágysz</h3><p>Sok mindenről tudod, mit kellene. Azt viszont egyre nehezebb megmondani, hogy te mit szeretnél valójában.</p></div>
-<div class="mini"><h3>Bűntudatod van, ha magadat választod</h3><p>Mintha az, hogy neked is vannak igényeid, automatikusan azt jelentené, hogy valaki másnak kevesebb jut.</p></div>
-</div>
-</section>
-
-<!-- BELETÖRŐDÉS + FELHÍVÁS -->
 <section style="background:#F3EAE5;border-top:1px solid #E6DAD3;border-bottom:1px solid #E6DAD3" class="kc-bg-sect kc-b-top kc-b-bot">
-<div style="max-width:1240px;margin:0 auto;padding:clamp(44px,6vw,80px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:32px 72px;align-items:center;justify-content:space-between">
-<p style="flex:1.3 1 420px;min-width:0;margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-style:italic;font-size:clamp(32px,4.4vw,60px);line-height:1.12;letter-spacing:-0.01em;color:#3A2A33;border-top:2px solid #D4AF6A;padding-top:28px;max-width:15em" class="kc-c-main">A beletörődés biztonságos. Ez benne a legveszélyesebb.</p>
-<div style="flex:1 1 300px;display:flex;flex-direction:column;gap:18px;align-items:flex-start;max-width:26em">
-<p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(24px,2.5vw,32px);line-height:1.25">Ha legalább egy mondatnál megálltál, érdemes beszélgetnünk.</p>
-<a class="btn btn-primary" href="#idopont">Időpontot kérek</a>
-<span style="font-size:15.5px;color:#6B5560" class="kc-c-mut">Nem kell előre több alkalom mellett elköteleződnöd.</span>
-</div>
+<div style="max-width:1240px;margin:0 auto;padding:clamp(44px,6vw,80px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-direction:column;gap:22px;align-items:flex-start">
+<h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.12;letter-spacing:-0.01em">Kiss Boglárka vagyok, coach.</h2>
+<p style="margin:0;font-size:18px;line-height:1.8;max-width:38em;color:#3F2E38" class="kc-c-body">Egy szakmai kiégés vezetett el a coachinghoz. Eleinte magamat szerettem volna jobban érteni. Azt, hogy miért vállalok mindig többet, és miért érzem mégis úgy, hogy ez is kevés. Ami önismereti útnak indult, abból idővel új hivatás lett.</p>
+<p style="margin:0;font-size:18px;line-height:1.8;max-width:38em;color:#3F2E38" class="kc-c-body">Ha kíváncsi vagy, hogyan jutottam el idáig, és miért éppen nőkkel dolgozom, olvass tovább.</p>
+<a class="btn btn-primary" href="#rolam">Rólam</a>
 </div>
 </section>
 
-<!-- FORDULÓPONT -->
 <section style="background:#4A2F3D;color:#FBF8F5" class="kc-bg-deep">
 <div style="max-width:1240px;margin:0 auto;padding:clamp(44px,6vw,80px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:36px 64px;align-items:center">
 <div class="ph" style="flex:1 1 280px;min-width:0;max-width:360px;aspect-ratio:4/5;position:relative;overflow:hidden;border-radius:18px"><img data-img="valasztas" alt="Kiss Boglárka mosolyogva áll egy világos térben" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block"></div>
 <div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:20px">
-<p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.8vw,50px);line-height:1.15;letter-spacing:-0.01em;border-top:2px solid #D4AF6A;padding-top:26px">„Hiszek abban, hogy mindig van választás.”</p>
+<p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(26px,3vw,40px);line-height:1.18;letter-spacing:-0.01em;border-top:2px solid #D4AF6A;padding-top:24px">„Hiszek abban, hogy mindig van választás.”</p>
 <p style="margin:0;font-size:17.5px;line-height:1.75;max-width:32em;color:#F3E4E6">Nem azért, mert minden helyzet könnyű. Hanem azért, mert mindig van lehetőség arra, hogy újra figyelni kezdj önmagadra.</p>
-<p style="margin:0;font-size:17.5px;line-height:1.75;max-width:32em;color:#EBD7DC">Nem mondom meg, mit válassz. Abban segítek, hogy meghalld a saját hangodat, felismerd a szükségleteidet, és legyen bátorságod ezek alapján választani.</p>
 </div>
 </div>
 </section>
 
-<!-- MIBEN SEGÍTHETEK + RÓLAM -->
-<section style="max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,80px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:24px;align-items:stretch">
-<div class="panel">
-<h2>Miben segíthetek?</h2>
-<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-style:italic;font-size:24px;color:#9A4F6B" class="kc-c-acc">Egyéni coaching</h3>
-<p>Ha van egy helyzet, amiben elakadtál, egy döntés, amit régóta halogatsz, vagy egyszerűen szeretnéd jobban érteni, mi történik benned, ezen dolgozhatunk együtt.</p>
-<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:auto"><a class="btn btn-primary" href="#ahogyan-dolgozom">Ahogyan dolgozom</a><a href="#miben-segithetek" style="font-weight:600;font-size:16px;padding:12px 0">Időtartamok és árak</a></div>
-</div>
-<div class="panel">
-<h2>Sokáig én is rossz helyen kerestem az elismerést.</h2>
-<p>Azt hittem, ha jól dolgozom, többet vállalok és mindig lehet rám számítani, egyszer majd elég leszek. Az önismeretben értettem meg, hogy az értékemet nem folyamatosan bizonyítanom kell. Meg kell tanulnom képviselni.</p>
-<p>Ez a felismerés ma azt is meghatározza, ahogyan másokkal dolgozom.</p>
-<div style="margin-top:auto"><a class="btn btn-primary" href="#rolam">Rólam</a></div>
-</div>
-</section>
-
-<!-- VÉLEMÉNYEK -->
-<section style="background:#F3EAE5;border-top:1px solid #E6DAD3;border-bottom:1px solid #E6DAD3" class="kc-bg-sect kc-b-top kc-b-bot">
-<div style="max-width:1240px;margin:0 auto;padding:clamp(44px,6vw,80px) clamp(20px,4vw,56px);box-sizing:border-box">
-<h2 style="margin:0 0 32px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(32px,3.8vw,48px);line-height:1.1;letter-spacing:-0.01em">Ti mondtátok</h2>
+<section style="max-width:1240px;margin:0 auto;padding:clamp(44px,6vw,80px) clamp(20px,4vw,56px);box-sizing:border-box">
+<h2 style="margin:0 0 32px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.1;letter-spacing:-0.01em">Ti mondtátok</h2>
 <div style="display:flex;flex-wrap:wrap;gap:32px 48px">
-<div class="msg"><div class="msg-from"><span class="msg-av" aria-hidden="true">J</span><div><p class="msg-name">Judit</p><p class="msg-role">női kör résztvevő</p></div></div><blockquote class="msg-bubble">Bogi azonnal bensőséges légkört tudott teremteni, ahol egyszerre volt helye a nehéz érzéseknek és a könnyed témáknak. Érezhetően sok figyelmet szentelt minden résztvevőnek.</blockquote></div>
-<div class="msg"><div class="msg-from"><span class="msg-av" aria-hidden="true">K</span><div><p class="msg-name">Kitti</p><p class="msg-role">coaching folyamat résztvevője</p></div></div><blockquote class="msg-bubble">Nagyon sokszor eszembe jut, honnan indultunk, mennyire mélyen voltam, és hol tartok most. Élvezem az új munkámat, várom a felvételimet a kommunikáció mesterszakra. Érdekes ennyi idő távlatából látni ezt a folyamatot: az eredmények nem azonnal, hanem sok-sok belefektetett munka után érkeznek meg.</blockquote></div>
-</div>
-</div>
-</section>
-
-<!-- ZÁRÓ FELHÍVÁS -->
-<section style="background:#4A2F3D;color:#FBF8F5" class="kc-bg-deep">
-<div style="max-width:1240px;margin:0 auto;padding:clamp(44px,6vw,80px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:36px 64px;align-items:center">
-<div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:22px;align-items:flex-start">
-<p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-style:italic;font-size:clamp(26px,3vw,38px);line-height:1.15;color:#D4AF6A">Én mire vágyom valójában?</p>
-<p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(28px,3.6vw,46px);line-height:1.2;letter-spacing:-0.01em;border-top:2px solid #D4AF6A;padding-top:26px">Nem kell tudnod a választ. Elég, ha érzed, hogy valamin változtatni szeretnél.</p>
-<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
-<a class="btn btn-light" href="#idopont">Időpontot kérek</a>
-<a class="btn btn-outline-light" href="#miben-segithetek">Árak és részletek</a>
-</div>
-<p style="margin:0;font-size:16px;line-height:1.6;max-width:34em;color:#EBD7DC">Írsz néhány mondatot arról, mivel szeretnél foglalkozni, és egyeztetünk egy időpontot.</p>
-</div>
-<div class="ph" style="flex:1 1 260px;min-width:0;max-width:340px;aspect-ratio:4/5;position:relative;overflow:hidden;border-radius:18px"><img data-img="zaras" alt="Kiss Boglárka mosolyogva, virágok előtt" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block"></div>
+<div class="msg"><div class="msg-from"><span class="msg-av" aria-hidden="true">L</span><div><p class="msg-name">Laura</p></div></div><blockquote class="msg-bubble">Már aznap másképp reagáltam egy nehéz helyzetben a gyerekemmel. Este összebújtunk, és elégedett voltam magammal. Bogi nélkül ez a délután egész másképp alakult volna.</blockquote></div>
+<div class="msg"><div class="msg-from"><span class="msg-av" aria-hidden="true">J</span><div><p class="msg-name">Judit</p><p class="msg-role">női kör résztvevő</p></div></div><blockquote class="msg-bubble">Bogi úgy vezette a női kört, hogy mindenkire jutott figyelme. Már az első alkalommal a nehéz érzésekről is ugyanolyan természetesen beszélhettünk, mint a könnyed témákról.</blockquote></div>
+<div class="msg"><div class="msg-from"><span class="msg-av" aria-hidden="true">K</span><div><p class="msg-name">Kitti</p><p class="msg-role">coaching folyamat résztvevője</p></div></div><blockquote class="msg-bubble">Amikor Bogival dolgoztunk, még csak elképzeltem, milyen lenne. Azóta át is éltem. Ma már élvezem az új munkámat, és a kommunikáció mesterszak felvételijét várom.</blockquote></div>
 </div>
 </section>
+<section style="background:#4A2F3D;color:#FBF8F5" class="kc-bg-deep"><div style="max-width:1000px;margin:0 auto;padding:clamp(48px,7vw,88px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-direction:column;gap:22px;align-items:flex-start"><p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.8vw,48px);line-height:1.15;letter-spacing:-0.01em">Ha eljött az ideje, beszélgessünk!</p><p style="margin:0;font-size:20px;line-height:1.6;color:#F3E4E6">Az első 30 perces alkalom ingyenes!</p><div style="display:flex;flex-wrap:wrap;gap:14px"><a class="btn btn-light" href="#idopont">Időpontot kérek</a><a class="btn btn-outline-light" href="#miben-segithetek">Megnézem a szolgáltatásokat</a></div></div></section>
 </main>
 <main id="page-rolam" data-title="Kiss Boglárka – Rólam" hidden>
-
-<!-- BEVEZETŐ -->
-<section style="max-width:1240px;margin:0 auto;padding:clamp(24px,4vw,56px) clamp(20px,4vw,56px) clamp(56px,7vw,96px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px 72px;align-items:center">
-<div style="flex:1 1 320px;min-width:0;max-width:520px;aspect-ratio:4/5;position:relative;overflow:hidden;border-radius:18px">
-<img data-img="szemelyes" alt="Kiss Boglárka portré" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block">
-</div>
+<section style="max-width:1240px;margin:0 auto;padding:clamp(24px,4vw,56px) clamp(20px,4vw,56px) clamp(48px,6vw,88px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px 72px;align-items:center">
+<div style="flex:1 1 320px;min-width:0;max-width:480px;aspect-ratio:4/5;position:relative;overflow:hidden;border-radius:18px"><img data-img="szemelyes" alt="Kiss Boglárka portré" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block"></div>
 <div style="flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:22px">
-<h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(40px,4.8vw,68px);line-height:1.05;letter-spacing:-0.02em">Kiss Boglárka vagyok.</h1>
-<p style="margin:0;font-size:20px;line-height:1.7;max-width:32em;color:#5A4651" class="kc-c-sec">Sokáig azt hittem, hogy az értékemet a teljesítményem bizonyítja. Ha jól dolgozom, ha többet vállalok, ha mindig lehet rám számítani, akkor majd eljön a pillanat, amikor végre elég leszek.</p>
-<p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:28px;line-height:1.3">Nem így történt.</p>
-<p style="margin:0;font-size:20px;line-height:1.7;max-width:32em;color:#5A4651" class="kc-c-sec">Az önismeretben értettem meg, hogy egész életemben rossz helyen kerestem az elismerést. Nem kell állandóan bizonyítanom az értékemet. Meg kell tanulnom képviselni azt.</p>
+<h1 class="sr">Rólam</h1>
+<p style="margin:0;font-size:20px;line-height:1.75;max-width:32em;color:#3F2E38" class="kc-c-body">Sokáig azt hittem, hogy az értékemet a teljesítményem bizonyítja. Ha jól dolgozom, ha többet vállalok, ha mindig lehet rám számítani, akkor majd eljön a pillanat, amikor végre elég leszek.</p>
+<p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(28px,3vw,36px);line-height:1.3">Nem így történt.</p>
+<p style="margin:0;font-size:20px;line-height:1.75;max-width:32em;color:#3F2E38" class="kc-c-body">Az önismeretben értettem meg, hogy egész életemben rossz helyen kerestem az elismerést. Nem kell állandóan bizonyítanom az értékemet. Meg kell tanulnom képviselni azt.</p>
 </div>
 </section>
 
-<!-- HÁROM FELISMERÉS -->
-<section style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,56px) clamp(56px,7vw,104px);box-sizing:border-box">
-<div style="display:flex;flex-wrap:wrap;gap:20px">
-<div style="flex:1 1 280px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:32px 28px" class="kc-bg-card kc-b-all">
-<h3 style="margin:0 0 14px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:24px;line-height:1.2">Nem kell mindig bizonyítanod</h3>
-<p style="margin:0;font-size:17px;line-height:1.65;color:#5A4651" class="kc-c-sec">Az értéked nem attól függ, mennyit bírsz el, mennyit teljesítesz, vagy hány ember számíthat rád.</p>
-</div>
-<div style="flex:1 1 280px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:32px 28px" class="kc-bg-card kc-b-all">
-<h3 style="margin:0 0 14px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:24px;line-height:1.2">A saját igényeid is számítanak</h3>
-<p style="margin:0;font-size:17px;line-height:1.65;color:#5A4651" class="kc-c-sec">Attól, hogy magadat is választod, nem leszel önző. A saját életedben neked is helyed van.</p>
-</div>
-<div style="flex:1 1 280px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:32px 28px" class="kc-bg-card kc-b-all">
-<h3 style="margin:0 0 14px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:24px;line-height:1.2">Mindig van választás</h3>
-<p style="margin:0;font-size:17px;line-height:1.65;color:#5A4651" class="kc-c-sec">Nem minden helyzet könnyű, és nem minden döntés fájdalommentes. De hiszek abban, hogy lehet egyre inkább önmagadból választani.</p>
-</div>
-</div>
-</section>
-
-<!-- MIÉRT LETT HIVATÁS -->
 <section style="background:#F3EAE5;border-top:1px solid #E6DAD3;border-bottom:1px solid #E6DAD3" class="kc-bg-sect kc-b-top kc-b-bot">
-<div style="max-width:1240px;margin:0 auto;padding:clamp(56px,8vw,104px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px 80px;align-items:center">
+<div style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px 80px;align-items:center">
 <div style="flex:1 1 280px;min-width:0;max-width:380px;aspect-ratio:2/3;position:relative;overflow:hidden;border-radius:18px"><img data-img="lezaras" alt="Kiss Boglárka egy világos nappaliban áll" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block"></div>
-<div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:24px;max-width:36em">
-<h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.6vw,48px);line-height:1.15;letter-spacing:-0.005em">Miért lett ebből hivatás?</h2>
-<p style="margin:0;font-size:18px;line-height:1.8;color:#5A4651;color:#3F2E38" class="kc-c-sec kc-c-body">Gyerekként láttam, milyen könnyen háttérbe szoríthatja egy nő önmagát. És azt is, milyen nagy ára lehet annak, ha túl sokáig marad egy olyan helyzetben, amelyben már nem tud önmaga lenni.</p>
-<p style="margin:0;font-size:18px;line-height:1.8;color:#5A4651;color:#3F2E38" class="kc-c-sec kc-c-body">Amikor elveszítettem az édesanyámat, megértettem valamit, ami azóta is velem van: néha nem a rossz döntésekért fizetünk a legtöbbet, hanem azokért, amelyeket soha nem mertünk meghozni.</p>
-<p style="margin:0;font-size:18px;line-height:1.8;color:#5A4651;color:#3F2E38" class="kc-c-sec kc-c-body">Akkor eldöntöttem, hogy én nem szeretném ezt az utat járni. Ma pedig azért dolgozom nőkkel, hogy ők se higgyék azt, hogy csak egyetlen lehetséges út van.</p>
+<div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:22px;max-width:36em">
+<h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.15;letter-spacing:-0.005em">Miért lett ebből hivatás?</h2>
+<p style="margin:0;font-size:18px;line-height:1.8;color:#3F2E38" class="kc-c-body">Gyerekként láttam, milyen könnyen háttérbe szoríthatja egy nő önmagát. És azt is, milyen nagy ára lehet annak, ha túl sokáig marad egy olyan helyzetben, amelyben már nem tud önmaga lenni.</p>
+<p style="margin:0;font-size:18px;line-height:1.8;color:#3F2E38" class="kc-c-body">Amikor elveszítettem az édesanyámat, megértettem valamit, ami azóta is velem van: néha nem a rossz döntésekért fizetünk a legtöbbet, hanem azokért, amelyeket soha nem mertünk meghozni.</p>
+<p style="margin:0;font-size:18px;line-height:1.8;color:#3F2E38" class="kc-c-body">Akkor eldöntöttem, hogy én nem szeretném ezt az utat járni. Ma pedig azért dolgozom nőkkel, hogy ők se higgyék azt, hogy csak egyetlen lehetséges út van.</p>
 </div>
 </div>
 </section>
-
-<!-- KIEMELT MONDAT -->
-<section style="background:#4A2F3D;color:#FBF8F5" class="kc-bg-deep">
-<div style="max-width:1000px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-direction:column;gap:36px;align-items:flex-start">
-<p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(28px,3.6vw,46px);line-height:1.22;letter-spacing:-0.01em;border-top:2px solid #D4AF6A;padding-top:32px">Nem azért, hogy megmondjam, hogyan élj. Hanem hogy amikor eljön a döntés pillanata, legyen bátorságod azt választani, ami valóban a tiéd.</p>
-<div style="display:flex;flex-wrap:wrap;gap:14px"><a class="btn btn-light" href="#miben-segithetek">Miben segíthetek?</a><a class="btn btn-outline-light" href="#idopont">Időpontot kérek</a></div>
-</div>
-</section>
-
+<section style="background:#4A2F3D;color:#FBF8F5" class="kc-bg-deep"><div style="max-width:900px;margin:0 auto;padding:clamp(48px,7vw,88px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-direction:column;gap:26px;align-items:flex-start"><p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-style:italic;font-size:clamp(24px,2.7vw,36px);line-height:1.22;letter-spacing:-0.005em;border-top:2px solid #D4AF6A;padding-top:22px;">„Nem akarom megmondani, hogyan élj. Azt szeretném, hogy amikor eljön a döntés pillanata, legyen bátorságod azt választani, ami valóban a tiéd.”</p></div></section>
+<section style="background:#4A2F3D;color:#FBF8F5" class="kc-bg-deep"><div style="max-width:1000px;margin:0 auto;padding:clamp(48px,7vw,88px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-direction:column;gap:22px;align-items:flex-start"><p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.8vw,48px);line-height:1.15;letter-spacing:-0.01em">Ha eljött az ideje, beszélgessünk!</p><p style="margin:0;font-size:20px;line-height:1.6;color:#F3E4E6">Az első 30 perces alkalom ingyenes!</p><div style="display:flex;flex-wrap:wrap;gap:14px"><a class="btn btn-light" href="#idopont">Időpontot kérek</a><a class="btn btn-outline-light" href="#miben-segithetek">Megnézem a szolgáltatásokat</a></div></div></section>
 </main>
 <main id="page-ahogyan-dolgozom" data-title="Kiss Boglárka – Ahogyan dolgozom" hidden>
-
-<!-- BEVEZETŐ -->
-<section style="max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,88px) clamp(20px,4vw,56px) clamp(48px,6vw,80px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:40px 80px;align-items:flex-end">
-<h1 style="flex:1 1 440px;min-width:0;margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(44px,5.6vw,84px);line-height:1.03;letter-spacing:-0.02em">Nem csak kérdezek.<br>Megérteni is segítek.</h1>
-<p style="flex:1 1 380px;min-width:0;margin:0;font-size:20px;line-height:1.7;max-width:30em;color:#5A4651" class="kc-c-sec">Nem hiszek a gyors megoldásokban. Abban hiszek, hogy a változás akkor kezdődik, amikor végre megérted, mi történik benned. Ezért a közös munkában nemcsak kérdezek. Segítek összerakni azt is, mi van a válaszaid mögött.</p>
+<section style="max-width:1240px;margin:0 auto;padding:clamp(32px,5vw,72px) clamp(20px,4vw,56px) clamp(44px,6vw,80px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:40px 72px;align-items:center">
+<div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:26px">
+<h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-style:italic;font-size:clamp(30px,3.6vw,48px);line-height:1.15;letter-spacing:-0.01em;border-top:2px solid #D4AF6A;padding-top:24px">„Nem csak kérdezek.<br>Megérteni is segítek.”</h1>
+<p style="margin:0;font-size:19px;line-height:1.75;max-width:30em;color:#5A4651" class="kc-c-sec">Nem hiszek a gyors megoldásokban. Abban hiszek, hogy a változás akkor kezdődik, amikor végre megérted, mi történik benned. Ezért a közös munkában nemcsak kérdezek. Segítek összerakni azt is, mi van a válaszaid mögött.</p>
+</div>
+<div style="flex:1 1 280px;min-width:0;max-width:400px;aspect-ratio:4/5;position:relative;overflow:hidden;border-radius:18px"><img data-img="nyito1" alt="Kiss Boglárka halványan mosolyogva, karba tett kézzel" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 24%;display:block"></div>
 </section>
 
-<!-- HÁROM LÉPÉS -->
-<section style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,56px) clamp(64px,8vw,112px);box-sizing:border-box">
-<div style="display:flex;flex-wrap:wrap;gap:20px">
-<div style="flex:1 1 300px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:36px 32px;display:flex;flex-direction:column;gap:14px" class="kc-bg-card kc-b-all">
-<p style="margin:0;font-size:16px;font-weight:600;color:#9A4F6B" class="kc-c-acc">01 – Kimondod</p>
-<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:28px;line-height:1.2">Először megnézzük, hol tartasz.</h3>
-<p style="margin:0;font-size:17px;line-height:1.7;color:#5A4651" class="kc-c-sec">Mi az, ami most nehéz? Mi ismétlődik újra és újra? Mit szeretnél másképp? Nem kell kész válaszokkal érkezned.</p>
-</div>
-<div style="flex:1 1 300px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:36px 32px;display:flex;flex-direction:column;gap:14px" class="kc-bg-card kc-b-all">
-<p style="margin:0;font-size:16px;font-weight:600;color:#9A4F6B" class="kc-c-acc">02 – Megérted</p>
-<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:28px;line-height:1.2">Megkeressük, mi van mögötte.</h3>
-<p style="margin:0;font-size:17px;line-height:1.7;color:#5A4651" class="kc-c-sec">Nemcsak kérdezek. Segítek megérteni, miért reagálsz bizonyos helyzetekben újra és újra ugyanúgy, és milyen minták vezethettek oda, ahol most vagy.</p>
-</div>
-<div style="flex:1 1 300px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:36px 32px;display:flex;flex-direction:column;gap:14px" class="kc-bg-card kc-b-all">
-<p style="margin:0;font-size:16px;font-weight:600;color:#9A4F6B" class="kc-c-acc">03 – Választasz</p>
-<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:28px;line-height:1.2">A döntés viszont a tiéd.</h3>
-<p style="margin:0;font-size:17px;line-height:1.7;color:#5A4651" class="kc-c-sec">Nem mondom meg, mit tegyél. Abban segítek, hogy tisztábban lásd önmagadat, felismerd, mire van szükséged, és ezek alapján hozd meg a saját döntésedet.</p>
-</div>
+<section style="background:#F3EAE5;border-top:1px solid #E6DAD3;border-bottom:1px solid #E6DAD3" class="kc-bg-sect kc-b-top kc-b-bot">
+<div style="max-width:1240px;margin:0 auto;padding:clamp(44px,6vw,80px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-direction:column;gap:20px;max-width:900px">
+<h2 style="margin:0 0 8px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.12;letter-spacing:-0.01em">Mi az egyéni coaching?</h2>
+<p style="margin:0;font-size:18px;line-height:1.8;color:#3F2E38" class="kc-c-body">Az egyéni coaching egy olyan beszélgetés, ahol végre nem azt kell nézned, hogy mások mit várnak tőled. Azzal foglalkozunk, ami most benned kérdés, feszültség vagy elakadás.</p>
+<p style="margin:0;font-size:18px;line-height:1.8;color:#3F2E38" class="kc-c-body">Lehetsz édesanya vagy gyermek nélkül. Élhetsz párkapcsolatban vagy egyedül. Nem az élethelyzeted számít, hanem az, hogy szeretnél tudatosabban dönteni a saját életedről.</p>
+<p style="margin:0;font-size:18px;line-height:1.8;color:#3F2E38" class="kc-c-body">A közös munka célja, hogy tisztábban lásd, mi történik benned, felismerd, mire van szükséged, és olyan döntéseket tudj hozni, amelyek nem félelemből, megfelelésből vagy bűntudatból, hanem önmagadból születnek.</p>
 </div>
 </section>
 
-<!-- ZÁRÓ IDÉZET -->
-<section style="background:#4A2F3D;color:#FBF8F5" class="kc-bg-deep">
-<div style="max-width:1240px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:40px 80px;align-items:center">
-<div style="flex:1 1 260px;min-width:0;max-width:380px;aspect-ratio:4/5;position:relative;overflow:hidden;border-radius:18px"><img data-img="nyito1" alt="Kiss Boglárka halványan mosolyogva, karba tett kézzel" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 24%;display:block"></div>
-<p style="flex:1 1 440px;min-width:0;margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-style:italic;font-size:clamp(34px,4.4vw,60px);line-height:1.1;letter-spacing:-0.01em;border-top:2px solid #D4AF6A;padding-top:28px">„Most, hogy kimondtam, már értem.”</p>
-<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:28px;align-items:flex-start">
-<p style="margin:0;font-size:19px;line-height:1.75;max-width:30em;color:#F3E4E6">Nekem ezek a legfontosabb pillanatok. Mert amikor valami, amit eddig csak éreztél, egyszer csak érthetővé válik, onnantól már lehet vele mit kezdeni.</p>
-<div style="display:flex;flex-wrap:wrap;gap:14px"><a class="btn btn-light" href="#miben-segithetek">Miben segíthetek?</a><a class="btn btn-outline-light" href="#idopont">Időpontot kérek</a></div>
+<section style="max-width:1240px;margin:0 auto;padding:clamp(44px,6vw,80px) clamp(20px,4vw,56px);box-sizing:border-box">
+<h2 style="margin:0 0 36px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.12;letter-spacing:-0.01em">Hogyan zajlik egy alkalom?</h2>
+<div style="display:flex;flex-wrap:wrap;gap:20px"><div style="flex:1 1 300px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:34px 30px;display:flex;flex-direction:column;gap:14px" class="kc-bg-card kc-b-all"><p style="margin:0;font-size:15px;font-weight:600;letter-spacing:.06em;color:#9A4F6B" class="kc-c-acc">01 — KIMONDOD</p><h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1.2">Először megnézzük, hol tartasz.</h3><p style="margin:0;font-size:17px;line-height:1.7;color:#5A4651" class="kc-c-sec">Mi az, ami most nehéz? Mi ismétlődik újra és újra? Mit szeretnél másképp? Nem kell kész válaszokkal érkezned.</p></div><div style="flex:1 1 300px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:34px 30px;display:flex;flex-direction:column;gap:14px" class="kc-bg-card kc-b-all"><p style="margin:0;font-size:15px;font-weight:600;letter-spacing:.06em;color:#9A4F6B" class="kc-c-acc">02 — MEGÉRTED</p><h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1.2">Megkeressük, mi van mögötte.</h3><p style="margin:0;font-size:17px;line-height:1.7;color:#5A4651" class="kc-c-sec">Nemcsak kérdezek. Segítek megérteni, miért reagálsz bizonyos helyzetekben újra és újra ugyanúgy, és milyen minták vezethettek oda, ahol most vagy.</p></div><div style="flex:1 1 300px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:34px 30px;display:flex;flex-direction:column;gap:14px" class="kc-bg-card kc-b-all"><p style="margin:0;font-size:15px;font-weight:600;letter-spacing:.06em;color:#9A4F6B" class="kc-c-acc">03 — VÁLASZTASZ</p><h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1.2">A döntés viszont a tiéd.</h3><p style="margin:0;font-size:17px;line-height:1.7;color:#5A4651" class="kc-c-sec">Nem mondom meg, mit tegyél. Abban segítek, hogy tisztábban lásd önmagadat, felismerd, mire van szükséged, és ezek alapján hozd meg a saját döntésedet.</p></div></div>
+</section>
+
+<section style="background:#F3EAE5;border-top:1px solid #E6DAD3;border-bottom:1px solid #E6DAD3" class="kc-bg-sect kc-b-top kc-b-bot">
+<div style="max-width:1240px;margin:0 auto;padding:clamp(44px,6vw,80px) clamp(20px,4vw,56px);box-sizing:border-box">
+<h2 style="margin:0 0 36px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.12;letter-spacing:-0.01em">Időtartam és ár</h2>
+<div style="display:flex;flex-wrap:wrap;gap:20px;max-width:960px">
+<div style="flex:1 1 340px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:34px 30px;display:flex;flex-direction:column;gap:12px" class="kc-bg-card kc-b-all"><h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1.2">Első beszélgetés</h3><p style="margin:0;font-size:15px;font-weight:600;letter-spacing:.04em;color:#6B5560" class="kc-c-mut">30 perc</p><p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:40px;line-height:1.1;color:#8E4A68" class="kc-c-acc">Ingyenes<span style="font-size:18px;color:#6B5560" class="kc-c-mut"></span></p><p style="margin:0;font-size:17px;line-height:1.65;color:#5A4651" class="kc-c-sec">Elmondhatod, mi foglalkoztat, felteheted a kérdéseidet, és közösen eldöntjük, szeretnénk-e együtt dolgozni.</p><div style="margin-top:8px"><a class="btn btn-primary" href="#idopont">Időpontot kérek</a></div></div>
+<div style="flex:1 1 340px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:34px 30px;display:flex;flex-direction:column;gap:12px" class="kc-bg-card kc-b-all"><h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1.2">Egyéni coaching</h3><p style="margin:0;font-size:15px;font-weight:600;letter-spacing:.04em;color:#6B5560" class="kc-c-mut">60 perc</p><p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:40px;line-height:1.1;color:#8E4A68" class="kc-c-acc">25 000 Ft<span style="font-size:18px;color:#6B5560" class="kc-c-mut"> / alkalom</span></p><p style="margin:0;font-size:17px;line-height:1.65;color:#5A4651" class="kc-c-sec">Személyesen vagy online találkozunk, ahogy neked kényelmesebb. Az alkalom díja mindkét esetben ugyanannyi.</p><div style="margin-top:8px"><a class="btn btn-primary" href="#idopont">Időpontot kérek</a></div></div>
 </div>
 </div>
 </section>
 
+<section style="background:#4A2F3D;color:#FBF8F5" class="kc-bg-deep"><div style="max-width:900px;margin:0 auto;padding:clamp(48px,7vw,88px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-direction:column;gap:26px;align-items:flex-start"><p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-style:italic;font-size:clamp(24px,2.7vw,36px);line-height:1.22;letter-spacing:-0.005em;border-top:2px solid #D4AF6A;padding-top:22px;">„Nem kell tudnod a választ. Elég, ha érzed, hogy valamin változtatni szeretnél.”</p></div></section>
+
+<section style="max-width:1240px;margin:0 auto;padding:clamp(44px,6vw,80px) clamp(20px,4vw,56px);box-sizing:border-box">
+<h2 style="margin:0 0 44px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.12;letter-spacing:-0.01em">Mi történik az időpontkérés után?</h2>
+<div style="display:flex;flex-wrap:wrap;gap:40px">
+<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:12px;border-top:2px solid #8E4A68;padding-top:24px" class="kc-b-plum"><p style="margin:0;font-size:15px;font-weight:600;letter-spacing:.06em;color:#9A4F6B" class="kc-c-acc">01</p><h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1.2">Jelentkezel</h3><p style="margin:0;font-size:17px;line-height:1.7;color:#5A4651" class="kc-c-sec">Írsz nekem néhány mondatot arról, mivel szeretnél foglalkozni, és egyeztetünk egy időpontot.</p></div>
+<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:12px;border-top:2px solid #8E4A68;padding-top:24px" class="kc-b-plum"><p style="margin:0;font-size:15px;font-weight:600;letter-spacing:.06em;color:#9A4F6B" class="kc-c-acc">02</p><h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1.2">Találkozunk</h3><p style="margin:0;font-size:17px;line-height:1.7;color:#5A4651" class="kc-c-sec">Az első alkalommal megnézzük, mi az a kérdés vagy élethelyzet, amivel dolgozni szeretnél.</p></div>
+<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:12px;border-top:2px solid #8E4A68;padding-top:24px" class="kc-b-plum"><p style="margin:0;font-size:15px;font-weight:600;letter-spacing:.06em;color:#9A4F6B" class="kc-c-acc">03</p><h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1.2">Eldöntjük, hogyan tovább</h3><p style="margin:0;font-size:17px;line-height:1.7;color:#5A4651" class="kc-c-sec">Lehet, hogy egyetlen beszélgetés elindít valamit. Lehet, hogy szeretnél tovább dolgozni rajta. Nem kell előre több alkalom mellett elköteleződnöd.</p></div>
+</div>
+</section>
+
+<section style="background:#F3EAE5;border-top:1px solid #E6DAD3;border-bottom:1px solid #E6DAD3" class="kc-bg-sect kc-b-top kc-b-bot">
+<div style="max-width:900px;margin:0 auto;padding:clamp(44px,6vw,80px) clamp(20px,4vw,56px);box-sizing:border-box">
+<p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-style:italic;font-size:clamp(24px,2.7vw,36px);line-height:1.22;border-top:2px solid #D4AF6A;padding-top:22px" class="kc-c-main">„Nem szeretném megmondani, hogyan élj. Azt szeretném, hogy a döntéseidet ne félelemből hozd meg, hanem önmagadból.”</p>
+</div>
+</section>
+<section style="background:#4A2F3D;color:#FBF8F5" class="kc-bg-deep"><div style="max-width:1000px;margin:0 auto;padding:clamp(48px,7vw,88px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-direction:column;gap:22px;align-items:flex-start"><p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.8vw,48px);line-height:1.15;letter-spacing:-0.01em">Ha eljött az ideje, beszélgessünk!</p><p style="margin:0;font-size:20px;line-height:1.6;color:#F3E4E6">Az első 30 perces alkalom ingyenes!</p><div style="display:flex;flex-wrap:wrap;gap:14px"><a class="btn btn-light" href="#idopont">Időpontot kérek</a></div></div></section>
 </main>
 <main id="page-miben-segithetek" data-title="Kiss Boglárka – Miben segíthetek" hidden>
-
-<!-- BEVEZETŐ -->
-<section style="max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,88px) clamp(20px,4vw,56px) clamp(48px,6vw,80px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:40px 80px;align-items:flex-end">
-<h1 style="flex:1 1 440px;min-width:0;margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(44px,5.4vw,80px);line-height:1.04;letter-spacing:-0.02em">Nem kell tudnod a választ. Elég, ha érzed, hogy valamin változtatni szeretnél.</h1>
-<p style="flex:1 1 380px;min-width:0;margin:0;font-size:20px;line-height:1.7;max-width:30em;color:#5A4651" class="kc-c-sec">A közös munka célja, hogy tisztábban lásd, mi történik benned, felismerd, mire van szükséged, és olyan döntéseket tudj hozni, amelyek nem félelemből, megfelelésből vagy bűntudatból, hanem önmagadból születnek.</p>
+<section style="max-width:1240px;margin:0 auto;padding:clamp(32px,5vw,72px) clamp(20px,4vw,56px) clamp(32px,4vw,56px);box-sizing:border-box;display:flex;flex-direction:column;gap:28px;align-items:flex-start">
+<h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(34px,4vw,52px);line-height:1.1;letter-spacing:-0.01em">Miben segíthetek?</h1>
+<div style="max-width:30em"><p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-style:italic;font-size:clamp(24px,2.7vw,36px);line-height:1.22;letter-spacing:-0.005em;border-top:2px solid #D4AF6A;padding-top:22px;">„A beletörődés biztonságos.<br>Ez benne a legveszélyesebb.”</p></div>
 </section>
-
-<!-- EGYÉNI COACHING -->
-<section style="background:#4A2F3D;color:#FBF8F5" class="kc-bg-deep">
-<div style="max-width:1240px;margin:0 auto;padding:clamp(56px,8vw,104px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px 80px;align-items:center">
-<div style="flex:1 1 260px;min-width:0;max-width:380px;aspect-ratio:4/5;position:relative;overflow:hidden;border-radius:18px"><img data-img="nyito" alt="Kiss Boglárka az asztalnál ülve, mosolyogva" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block"></div>
-<div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:24px;max-width:36em">
-<h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.6vw,48px);line-height:1.15;letter-spacing:-0.005em;font-size:clamp(34px,4vw,52px);border-top:2px solid #D4AF6A;padding-top:28px">Egyéni coaching</h2>
-<p style="margin:0;font-size:19px;line-height:1.8;color:#F3E4E6">Az egyéni coaching egy olyan beszélgetés, ahol végre nem azt kell nézned, hogy mások mit várnak tőled. Azzal foglalkozunk, ami most benned kérdés, feszültség vagy elakadás.</p>
-<p style="margin:0;font-size:19px;line-height:1.8;color:#F3E4E6">Lehetsz édesanya vagy gyermek nélkül. Élhetsz párkapcsolatban vagy egyedül. Nem az élethelyzeted számít, hanem az, hogy szeretnél tudatosabban dönteni a saját életedről.</p>
-</div>
-</div>
+<section style="max-width:1240px;margin:0 auto;padding:clamp(16px,3vw,40px) clamp(20px,4vw,56px) clamp(48px,6vw,88px);box-sizing:border-box">
+<h2 style="margin:0 0 32px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.12;letter-spacing:-0.01em">Mikor érdemes hozzám fordulnod?</h2>
+<div style="display:flex;flex-wrap:wrap;gap:20px"><div class="pbox"><h3>Ha nehezen mondasz nemet</h3><p>Gyakran többet vállalsz, mint szeretnél, mert nehéz csalódást okoznod vagy konfliktust vállalnod.</p></div><div class="pbox"><h3>Ha mindig mások kerülnek előre</h3><p>Figyelsz mindenkire, intézel, segítesz, megoldasz – és közben egyre kevesebb figyelem jut rád.</p></div><div class="pbox"><h3>Ha döntés előtt állsz</h3><p>Tudod, hogy valamin változtatnál, de nem látod tisztán, merre indulj.</p></div><div class="pbox"><h3>Ha már nem tudod, mire vágysz</h3><p>Annyi ideje alkalmazkodsz másokhoz és az elvárásokhoz, hogy nehéz meghallanod a saját igényeidet.</p></div><div class="pbox"><h3>Ha bűntudatod van, amikor magadat választod</h3><p>Szeretnél határokat húzni úgy, hogy közben ne érezd magad önzőnek vagy rossz embernek.</p></div><div class="pbox"><h3>Ha szeretnél jobban kiállni magadért</h3><p>Szeretnéd magabiztosabban képviselni a véleményedet, a szükségleteidet és a döntéseidet.</p></div></div>
 </section>
-
-<!-- MIKOR ÉRDEMES -->
-<section style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,88px) clamp(20px,4vw,56px);box-sizing:border-box">
-<h2 style="margin:0 0 40px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(32px,3.8vw,48px);line-height:1.1;letter-spacing:-0.01em">Mikor érdemes hozzám fordulnod?</h2>
-<div style="display:flex;flex-wrap:wrap;gap:20px">
-<div style="flex:1 1 320px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:30px 28px" class="kc-bg-card kc-b-all">
-<h3 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:23px;line-height:1.2">Ha nehezen mondasz nemet</h3>
-<p style="margin:0;font-size:17px;line-height:1.65;color:#5A4651" class="kc-c-sec">Gyakran többet vállalsz, mint szeretnél, mert nehéz csalódást okoznod vagy konfliktust vállalnod.</p>
-</div>
-<div style="flex:1 1 320px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:30px 28px" class="kc-bg-card kc-b-all">
-<h3 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:23px;line-height:1.2">Ha mindig mások kerülnek előre</h3>
-<p style="margin:0;font-size:17px;line-height:1.65;color:#5A4651" class="kc-c-sec">Figyelsz mindenkire, intézel, segítesz, megoldasz – és közben egyre kevesebb figyelem jut rád.</p>
-</div>
-<div style="flex:1 1 320px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:30px 28px" class="kc-bg-card kc-b-all">
-<h3 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:23px;line-height:1.2">Ha döntés előtt állsz</h3>
-<p style="margin:0;font-size:17px;line-height:1.65;color:#5A4651" class="kc-c-sec">Tudod, hogy valamin változtatnál, de nem látod tisztán, merre indulj.</p>
-</div>
-<div style="flex:1 1 320px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:30px 28px" class="kc-bg-card kc-b-all">
-<h3 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:23px;line-height:1.2">Ha már nem tudod, mire vágysz</h3>
-<p style="margin:0;font-size:17px;line-height:1.65;color:#5A4651" class="kc-c-sec">Annyi ideje alkalmazkodsz másokhoz és az elvárásokhoz, hogy nehéz meghallanod a saját igényeidet.</p>
-</div>
-<div style="flex:1 1 320px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:30px 28px" class="kc-bg-card kc-b-all">
-<h3 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:23px;line-height:1.2">Ha bűntudatod van, amikor magadat választod</h3>
-<p style="margin:0;font-size:17px;line-height:1.65;color:#5A4651" class="kc-c-sec">Szeretnél határokat húzni úgy, hogy közben ne érezd magad önzőnek vagy rossz embernek.</p>
-</div>
-<div style="flex:1 1 320px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:30px 28px" class="kc-bg-card kc-b-all">
-<h3 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:23px;line-height:1.2">Ha szeretnél jobban kiállni magadért</h3>
-<p style="margin:0;font-size:17px;line-height:1.65;color:#5A4651" class="kc-c-sec">Szeretnéd magabiztosabban képviselni a véleményedet, a szükségleteidet és a döntéseidet.</p>
-</div>
-</div>
-</section>
-
-<!-- HOSSZ ÉS ÁR -->
-<section style="background:#F3EAE5;border-top:1px solid #E6DAD3;border-bottom:1px solid #E6DAD3" class="kc-bg-sect kc-b-top kc-b-bot">
-<div style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,88px) clamp(20px,4vw,56px);box-sizing:border-box">
-<h2 style="margin:0 0 40px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(32px,3.8vw,48px);line-height:1.1;letter-spacing:-0.01em">Milyen hosszú alkalmat válassz?</h2>
-<div style="display:flex;flex-wrap:wrap;gap:20px;max-width:960px">
-<div style="flex:1 1 340px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:36px 32px;display:flex;flex-direction:column;gap:14px" class="kc-bg-card kc-b-all">
-<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:28px;line-height:1.2">60 perces coaching</h3>
-<p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:44px;line-height:1.1;color:#8E4A68" class="kc-c-acc">20 000 Ft</p>
-<p style="margin:0;font-size:17px;line-height:1.65;color:#5A4651" class="kc-c-sec">Akkor jó választás, ha egy konkrét témával, helyzettel vagy döntéssel szeretnél dolgozni.</p>
-<div style="margin-top:10px"><a class="btn btn-primary" href="#idopont">Időpontot kérek</a></div>
-</div>
-<div style="flex:1 1 340px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:18px;padding:36px 32px;display:flex;flex-direction:column;gap:14px" class="kc-bg-card kc-b-all">
-<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:28px;line-height:1.2">90 perces coaching</h3>
-<p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:44px;line-height:1.1;color:#8E4A68" class="kc-c-acc">25 000 Ft</p>
-<p style="margin:0;font-size:17px;line-height:1.65;color:#5A4651" class="kc-c-sec">Akkor érdemes ezt választanod, ha összetettebb élethelyzettel érkezel, vagy szeretnél több időt hagyni arra, hogy mélyebben kibontsuk, mi történik benned.</p>
-<div style="margin-top:10px"><a class="btn btn-primary" href="#idopont">Időpontot kérek</a></div>
-</div>
-</div>
-</div>
-</section>
-
-<!-- HOGYAN ZAJLIK -->
-<section style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,88px) clamp(20px,4vw,56px);box-sizing:border-box">
-<h2 style="margin:0 0 48px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(32px,3.8vw,48px);line-height:1.1;letter-spacing:-0.01em">Hogyan zajlik?</h2>
-<div style="display:flex;flex-wrap:wrap;gap:40px">
-<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:12px;border-top:2px solid #8E4A68;padding-top:24px" class="kc-b-plum">
-<p style="margin:0;font-size:16px;font-weight:600;color:#9A4F6B" class="kc-c-acc">1. lépés</p>
-<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1.2">Jelentkezel</h3>
-<p style="margin:0;font-size:17px;line-height:1.7;color:#5A4651" class="kc-c-sec">Írsz nekem néhány mondatot arról, mivel szeretnél foglalkozni, és egyeztetünk egy időpontot.</p>
-</div>
-<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:12px;border-top:2px solid #8E4A68;padding-top:24px" class="kc-b-plum">
-<p style="margin:0;font-size:16px;font-weight:600;color:#9A4F6B" class="kc-c-acc">2. lépés</p>
-<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1.2">Találkozunk</h3>
-<p style="margin:0;font-size:17px;line-height:1.7;color:#5A4651" class="kc-c-sec">Az első alkalommal megnézzük, mi az a kérdés vagy élethelyzet, amivel dolgozni szeretnél.</p>
-</div>
-<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:12px;border-top:2px solid #8E4A68;padding-top:24px" class="kc-b-plum">
-<p style="margin:0;font-size:16px;font-weight:600;color:#9A4F6B" class="kc-c-acc">3. lépés</p>
-<h3 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1.2">Eldöntjük, hogyan tovább</h3>
-<p style="margin:0;font-size:17px;line-height:1.7;color:#5A4651" class="kc-c-sec">Lehet, hogy egyetlen beszélgetés elindít valamit. Lehet, hogy szeretnél tovább dolgozni rajta. Nem kell előre több alkalom mellett elköteleződnöd.</p>
-</div>
-</div>
-</section>
-
-<!-- ZÁRÁS -->
-<section style="background:#4A2F3D;color:#FBF8F5" class="kc-bg-deep">
-<div style="max-width:1000px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-direction:column;gap:32px;align-items:flex-start">
-<p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(28px,3.6vw,46px);line-height:1.22;letter-spacing:-0.01em;border-top:2px solid #D4AF6A;padding-top:32px">„Nem szeretném megmondani, hogyan élj. Azt szeretném, hogy a döntéseidet ne félelemből hozd meg, hanem önmagadból.”</p>
-<p style="margin:0;font-size:20px;line-height:1.7;max-width:30em;color:#F3E4E6">Ha úgy érzed, eljött az ideje, hogy foglalkozz azzal, ami most benned van, beszélgessünk.</p>
-<a class="btn btn-light" href="#idopont">Időpontot kérek</a>
-</div>
-</section>
-
+<section style="background:#4A2F3D;color:#FBF8F5" class="kc-bg-deep"><div style="max-width:1000px;margin:0 auto;padding:clamp(48px,7vw,88px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-direction:column;gap:22px;align-items:flex-start"><p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.8vw,48px);line-height:1.15;letter-spacing:-0.01em">Ha eljött az ideje, beszélgessünk!</p><p style="margin:0;font-size:20px;line-height:1.6;color:#F3E4E6">Az első 30 perces alkalom ingyenes!</p><div style="display:flex;flex-wrap:wrap;gap:14px"><a class="btn btn-light" href="#idopont">Időpontot kérek</a><a class="btn btn-outline-light" href="#miben-segithetek">Megnézem a szolgáltatásokat</a></div></div></section>
 </main>
 <main id="page-videok" data-title="Kiss Boglárka – Videók" hidden>
 <section style="max-width:1240px;margin:0 auto;padding:clamp(32px,5vw,64px) clamp(20px,4vw,56px) clamp(8px,1.5vw,16px);box-sizing:border-box">
@@ -897,8 +730,8 @@ var VIDEOK=[
 <span class="art-img"><img data-base="iras-1" alt="" loading="lazy"></span>
 <span class="art-body">
 <span class="art-meta">2026. november 20. · Kiss Boglárka</span>
-<span class="art-t">Mit jelent valójában tudatosan dönteni?</span>
-<span class="art-ex">A tudatos döntés nem a tökéletes döntést jelenti. Arról van szó, hogy a saját vágyainkat meg tudjuk különböztetni a környezetünk elvárásaitól.</span>
+<span class="art-t">Hogyan mondd el a férfinak?</span>
+<span class="art-ex">Ha már sokszor elmondtad, mégsem változik semmi, érdemes megnézni, hogyan hangzik el a mondat. Egy hétköznapi esti jeleneten keresztül mutatom meg, hogyan mondhatod el úgy, hogy a másik is meghallja.</span>
 <span class="art-more">Elolvasom →</span>
 </span>
 </a>
@@ -906,8 +739,8 @@ var VIDEOK=[
 <span class="art-img"><img data-base="iras-2" alt="" loading="lazy"></span>
 <span class="art-body">
 <span class="art-meta">2026. november 6. · Kiss Boglárka</span>
-<span class="art-t">Miért nehéz nemet mondani, és mit tehetünk ellene?</span>
-<span class="art-ex">A nemet mondás gyakran nem az akaratunkon múlik. Megnézzük, mi áll mögötte, és hogyan lehet kisebb lépésekkel gyakorolni.</span>
+<span class="art-t">Férjhez mentem, gyerekem született. Mikor jön a „boldogan éltek”?</span>
+<span class="art-ex">Az esküvő és az első gyerek után sokan azt várják, hogy a boldogság magától megérkezik. Arról írok, mi történik, amikor az átlagos kedd délután nem olyan, mint amilyennek elképzelték, és mit jelentenek a boldogságkavicsok.</span>
 <span class="art-more">Elolvasom →</span>
 </span>
 </a>
@@ -915,67 +748,82 @@ var VIDEOK=[
 <span class="art-img"><img data-base="iras-3" alt="" loading="lazy"></span>
 <span class="art-body">
 <span class="art-meta">2026. október 23. · Kiss Boglárka</span>
-<span class="art-t">Kis lépések, amelyek tényleg elmozdítanak</span>
-<span class="art-ex">A változás ritkán indul nagy elhatározással. Sokkal gyakrabban egy kis, jól megválasztott lépéssel kezdődik.</span>
+<span class="art-t">Egy kétnapos kísérlet azokkal, akikkel egyébként is találkozol.</span>
+<span class="art-ex">Két napig próbáld ki: azokkal az emberekkel, akikkel amúgy is találkozol, válts egy mondattal többet a szokásosnál. Egy kis beszélgetés többet adhat, mint gondolnád.</span>
 <span class="art-more">Elolvasom →</span>
 </span>
 </a>
 </div>
 </section>
 </main>
-<main id="page-iras-1" data-title="Kiss Boglárka – Mit jelent valójában tudatosan dönteni?" hidden>
+<main id="page-iras-1" data-title="Kiss Boglárka – Hogyan mondd el a férfinak?" hidden>
 <section style="max-width:820px;margin:0 auto;padding:clamp(40px,6vw,88px) clamp(20px,4vw,56px) clamp(24px,3vw,40px);box-sizing:border-box">
 <div style="display:flex;flex-direction:column;gap:24px">
 <a href="#irasaim" style="font-size:15px;font-weight:600;color:#9A4F6B;text-decoration:none" class="kc-c-acc">← Vissza az írásokhoz</a>
-<h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(34px,4.4vw,56px);line-height:1.15;letter-spacing:-0.01em">Mit jelent valójában tudatosan dönteni?</h1>
+<h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(32px,4.2vw,52px);line-height:1.15;letter-spacing:-0.01em">Hogyan mondd el a férfinak?</h1>
 <p style="margin:0;font-size:15.5px;color:#6B5560" class="kc-c-mut">2026. november 20. · Kiss Boglárka</p>
 </div>
 </section>
 <section style="max-width:820px;margin:0 auto;padding:0 clamp(20px,4vw,56px) clamp(56px,7vw,104px);box-sizing:border-box">
 <div class="art-hero" data-hide-empty><img data-base="iras-1" alt="" loading="lazy"></div>
 <div style="display:flex;flex-direction:column;gap:28px;border-top:1px solid #D4AF6A;padding-top:40px">
-<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Sokan úgy gondolják, hogy a tudatos döntés egyet jelent a tökéletes döntéssel. Úgy képzelik, hogy ha elég információt gyűjtenek, és elég sokáig mérlegelnek, egyszer csak világossá válik a helyes út. A tapasztalat viszont azt mutatja, hogy a legtöbb elakadásunk nem információhiányból fakad, hanem abból a bizonytalanságból, hogy mit is szeretnénk valójában.</p>
-<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">A tudatos döntés első lépése, hogy megkülönböztetjük egymástól azt, amit mi akarunk, és azt, amit mások várnak el tőlünk. Ez elsőre egyszerűnek hangzik, a gyakorlatban mégis sok időt kér. Hosszú évek alatt megszokhatjuk, hogy a környezetünk elvárásait észrevétlenül a saját vágyainkká fordítjuk, és már nem tudjuk, honnan jött az a gondolat, amelyik eddig vezetett minket.</p>
-<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Segíthet, ha a döntés előtt leírjuk, mi az, ami számunkra igazán fontos, és mi az, amit semmiért nem adnánk fel. Ezek az értékeink: nem ítéletek, hanem iránytűk. Amikor egy lehetőséget velük szembesítünk, gyakran szinte azonnal érezzük, melyik irányba húz a testünk, a gondolataink pedig csak utána kapcsolódnak be.</p>
-<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Végül érdemes elfogadni, hogy tudatosan dönteni nem azt jelenti, hogy soha nem tévedünk. Azt jelenti, hogy vállaljuk a döntésünket, és ha kell, később újragondoljuk. Ez a hozzáállás nyugalmat ad, és sokkal kevesebb bűntudattal jár, mint az örökös halogatás.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">„De hát én ezt már annyiszor elmondtam neki!” Több ügyfelemtől is hallottam már ezt a mondatot. Van valami, ami fontos neki, többször szóba is hozta a férjének, mégis minden maradt a régiben. A férje talán még azt is el tudná ismételni, mit mondott neki. Csak azt nem érti, hogy ez a feleségének miért jelent ennyit.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Ilyenkor meg szoktam kérni az ügyfelemet, hogy idézze fel a legutóbbi ilyen beszélgetést. Ha ott lettem volna velük, pontosan mit hallottam volna?</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Mondjuk, te főzted a vacsorát. Amikor befejezitek az evést, a férjed feláll, átmegy a nappaliba, és előveszi a telefonját. Te ott maradsz a tányérokkal, a vacsora maradékával meg a lábassal a tűzhelyen. Utánaszólsz a konyhából, hogy „Hagyd csak, majd én elpakolok!” Neked ebben a mondatban benne van az egész napod. Ő viszont a hangsúlyodból legfeljebb annyit hall, hogy mérges vagy rá. Azt már nehezebb kitalálnia, hogy mi esne jól neked.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Itt szoktuk elővenni az asszertív kommunikációt. Ennek az egyik alapja az énüzenet. Elmondod, hogyan élted meg, ami történt, miért fontos ez neked, és mit szeretnél kérni tőle. A „Nekem az a bajom, hogy te soha nem veszed észre, mit kellene csinálni” ugyan a „nekem” szóval kezdődik, de a mondat végére már ítéletet is mondtál róla. És a szemrehányáshoz néha még ennyi szó sem kell. Elég egy szemforgatás vagy az a bizonyos hangsúly a „köszönöm” végén.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Hogyan hangozhatna ez a beszélgetés ugyanazon az estén?</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Menj át hozzá a nappaliba, és ülj le mellé. Ha nektek ez természetes, simítsd meg a hátát, érintsd meg a karját, vagy egy pillanatra fogd meg a kezét. Közben mondhatod neki, hogy „Szeretnék veled beszélni valamiről. Leteszed egy kicsit a telefonod?”</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Hogy miért számít az érintés? Gondolj bele, hány mondatot váltotok esténként úgy, hogy közben fel sem néztek abból, amit éppen csináltok. A férjed a telefonját nézi, hallja, hogy beszélsz hozzá, talán válaszol is, de a figyelme egy része még annál az üzenetnél jár, amit olvasott. Amikor mellé ülsz, és finoman megérinted a karját, az a mozdulat egy pillanatra kizökkentheti. Felnéz, találkozik a tekintetetek, és érzékeli, hogy most olyasmit szeretnél elmondani neki, amihez kéred a teljes figyelmét.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Az érintésedből azt is megérezheti, milyen szándékkal ülsz le mellé. Lehet, hogy a férjed is éppen így fejezi ki a törődését. Amikor látja rajtad, hogy nehéz napod volt, odalép hozzád, átölel, és neked abból az ölelésből rögtön világos, hogy észrevette. Ha köztetek is vannak ilyen mozdulatok, neki is sokat jelenthet, hogy megfogod a kezét. A „szeretnék veled beszélni” hallatán talán már találgatná, mi a baj. A simításodból közben azt is érezheti, hogy ugyanolyan szeretettel ülsz mellette, mint máskor, még ha olyasmiről szeretnél is beszélni, ami rosszulesett. Elég az elején ez az egy mozdulat. Amikor letette a telefont, és feléd fordult, mondd el neki, ami benned van.</p>
+<blockquote style="margin:0;border-left:3px solid #D4AF6A;padding:4px 0 4px 22px;font-size:19px;line-height:1.85;font-style:italic;color:#3F2E38" class="kc-c-body">„Ma reggel én vittem oviba a gyereket, aztán anyuval bevásároltam, délután még betettem egy mosást, és megfőztem a vacsorát. Mire leültünk enni, már nagyon elfáradtam. Rosszulesett, amikor átjöttél a nappaliba, én meg ott maradtam a teli asztalnál. Én is szívesen leültem volna melléd. Szeretném, ha azokon az estéken, amikor én főzök, te pakolnál el az asztalról, és te tennéd be az edényeket a mosogatógépbe. Nekem jólesne, ha vacsora után úgy állhatnék fel, hogy tudom, ezt átveszed. Mit gondolsz, meg tudunk ebben egyezni?”</blockquote>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Persze nem kell tételesen felsorolnod, mi mindent csináltál aznap. A fáradtságodat sem kell igazolnod. Azt viszont érdemes megfogalmaznod, miért jelent neked ennyit ez a látszólag apró dolog. Lehet, hogy az a tíz perc pihenés hiányzik a napod végéről. De az is lehet, hogy ha a férjed vacsora után magától nekiállna elpakolni, abból éreznéd, hogy ő is látja, mennyi dolgod volt aznap. Ha ez az, ami igazán fontos neked, ezt is mondd el neki.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">És amikor megkérdezed, meg tudtok-e ebben egyezni, hagyj időt a válaszára. Lehet, hogy rögtön igent mond. Lehet, hogy neki más ötlete van arra, hogyan osszátok meg az esti teendőket. Innen már van miről beszélgetnetek. Te elmondtad, mire lenne szükséged, ő pedig elmondhatja, mit tud vállalni.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Próbáld ki legközelebb, amikor már a nyelveden van az a bizonyos „Hagyd csak, majd én!” Mit szeretnél, hogy a férjed megértsen ebből a mondatból? Menj oda hozzá, és mondd el neki azt.</p>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:48px"><a class="btn btn-ghost" href="#irasaim">Több írás</a><a class="btn btn-primary" href="#kapcsolat">Beszélgessünk</a></div>
 </section>
 </main>
-<main id="page-iras-2" data-title="Kiss Boglárka – Miért nehéz nemet mondani, és mit tehetünk ellene?" hidden>
+<main id="page-iras-2" data-title="Kiss Boglárka – Férjhez mentem, gyerekem született. Mikor jön a „boldogan éltek”?" hidden>
 <section style="max-width:820px;margin:0 auto;padding:clamp(40px,6vw,88px) clamp(20px,4vw,56px) clamp(24px,3vw,40px);box-sizing:border-box">
 <div style="display:flex;flex-direction:column;gap:24px">
 <a href="#irasaim" style="font-size:15px;font-weight:600;color:#9A4F6B;text-decoration:none" class="kc-c-acc">← Vissza az írásokhoz</a>
-<h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(34px,4.4vw,56px);line-height:1.15;letter-spacing:-0.01em">Miért nehéz nemet mondani, és mit tehetünk ellene?</h1>
+<h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(32px,4.2vw,52px);line-height:1.15;letter-spacing:-0.01em">Férjhez mentem, gyerekem született. Mikor jön a „boldogan éltek”?</h1>
 <p style="margin:0;font-size:15.5px;color:#6B5560" class="kc-c-mut">2026. november 6. · Kiss Boglárka</p>
 </div>
 </section>
 <section style="max-width:820px;margin:0 auto;padding:0 clamp(20px,4vw,56px) clamp(56px,7vw,104px);box-sizing:border-box">
 <div class="art-hero" data-hide-empty><img data-base="iras-2" alt="" loading="lazy"></div>
 <div style="display:flex;flex-direction:column;gap:28px;border-top:1px solid #D4AF6A;padding-top:40px">
-<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Sok nő számára a nemet mondás kimondottan megterhelő. Közben pontosan tudjuk, hogy nem vállalhatunk el mindent, mégis igent mondunk, aztán napokig szorongunk emiatt. Ez nem gyengeség és nem akarathiány, hanem egy hosszú ideje tanult minta, amely valaha a közösségben való biztonságot szolgálta.</p>
-<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Az igen mögött sokszor az a félelem áll, hogy ha elutasítunk valakit, megsérül a kapcsolat, vagy kevésbé fognak szeretni minket. Ezért a nemet mondás valójában nem a másikról szól, hanem arról, mennyire bízunk abban, hogy a kapcsolataink kibírnak egy őszinte választ. A legtöbb esetben jobban kibírják, mint gondolnánk.</p>
-<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Gyakorolni lehet, és nem kell rögtön a nagy helyzetekkel kezdeni. Próbáljuk meg először olyan helyen, ahol kicsi a tét: egy kéretlen meghívásnál, egy plusz feladatnál, egy fölösleges megbeszélésnél. Érdemes előre megfogalmazni egy rövid mondatot, amely udvarias, de egyértelmű, és nem tartalmaz hosszú magyarázkodást.</p>
-<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Az is segít, ha a nemet nem elutasításként, hanem egy másik igenként értelmezzük. Ha nemet mondunk valamire, akkor igent mondunk az energiánkra, az időnkre vagy a saját terveinkre. Ez a szemlélet fokozatosan megváltoztatja, hogyan érezzük magunkat a döntéseink után.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">„És ti mikor házasodtok össze?” Az esküvő után szinte ugyanazzal a lendülettel érkezik a következő kérdés. „Na és mikor jön a baba?” Több fiatalon anyává vált ügyfelemmel beszélgetve is az az érzésem, hogy mire ezeket a kérdéseket valaki hangosan felteszi nekik, ők már rég tudják a választ. Van a fejükben egy életkor, amire szeretnének férjhez menni, és egy másik, amire már jó lenne, ha megszületne az első gyerek. Azt sokkal nehezebben tudják megmondani, hogy ezeket a határidők mikor és kitől származnak.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">És közben persze lehet, hogy tényleg ehhez a férfihoz akartak hozzámenni. Vágytak arra a kisbabára is. Ami később meglepi őket, az az, hogy valahol azt is természetesnek vették, hogy ha ez a két dolog megtörténik, akkor ők boldogok lesznek. Eddig szólt a történet, amit maguk elé képzeltek. Mint a mesében, ahol az esküvő után már csak egy mondat van hátra. „És boldogan éltek, amíg meg nem haltak.”</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Csakhogy ők másnap reggel is felébrednek. Sokszor még harmincévesek sincsenek, és éppen csak kezdik megtanulni, milyen feleségként élni valakivel, amikor már azt is tanulják, hogyan legyenek anyák. Közben ott van az az elképzelésük is, hogy egy rendes feleség vezeti a háztartást, gondoskodik a férjéről, és estére marad benne annyi figyelem, hogy meg is hallgassa, milyen napja volt. Aztán a férjük este odabújna hozzájuk a kanapén, ők pedig arra gondolnak, milyen jó lenne öt percig úgy ülni, hogy senki nem ér hozzájuk. És ettől rögtön rosszul érzik magukat.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Amikor erről beszélgetünk, sokszor az üresség a legpontosabb szó arra, amit éreznek. Egész nap van mit csinálniuk, valakinek mindig szüksége van rájuk, mégis hiányzik valami. Nehéz ezt akár maguknak is bevallani. Hiszen, ha szeretik a férjüket, és ők akarták ezt a kisbabát, akkor mégis hogyan mondhatnák ki, hogy „én ezt nem így képzeltem”? Van, akiben ez a kérdés egyre több szorongást kelt. Már akkor is azt figyeli, vajon azt érzi-e, amit egy anyának éreznie kellene, amikor a karjában tartja a gyerekét. Így pedig hozzá is, a férjéhez is nehezebb kapcsolódnia.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Ilyenkor szeretem megkérdezni, hogyan képzelte el annak idején egy egészen átlagos kedd délutánját a családjával. Az esküvőjéről általában volt képe. Arról is, milyen lesz először hazavinni a babát. De ki gondolt előre arra a keddre, amikor délután kettőkor még ott az érintetlen reggeli az asztalon, végre elaludt a gyerek, és most el kell dönteni, hogy eszik, lezuhanyozik, vagy ő is lefekszik egy kicsit? A családról kapott képbe ezek a délutánok valahogy nem kerültek bele. Pedig egy családi élet jórészt ilyen délutánokból is áll.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">A közös munkában ezért gyakran végigveszünk egyetlen napot. Mit csinált aznap? Mi volt nehéz? Mit oldott meg? Előfordul, hogy úgy ül le velem szemben valaki, hogy szerinte egész nap semmire nem jutott. Aztán ahogy mesél, kiderül, hogy egy nyűgös délelőttön rájött, mitől nyugszik meg a kisbabája. Vagy végre elmondta a férjének, hogy amikor hazaér, vegye át egy kicsit a gyereket, mert szeretne egyedül lemenni a boltba. Ezek fölött könnyű átsiklani, különösen akkor, ha a nap végén még mindig ugyanaz a kupac ruha vár a fotelben. Pedig abból, ahogyan elmeséli azt a tíz perc sétát a boltig, már azt is hallani, hogy neki magának mi hiányzott abból a napból.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Én ezeket az apró örömöket, felismeréseket, sikerélményeket boldogságkavicsoknak hívom. Úgy képzelem, van hozzájuk egy befőttesüveg. Belekerülhet az a pillanat, amikor fürdetés után összenevettek a férjével a csuromvizes fürdőszoba közepén. Az is, amikor a kisbabája megnyugodott a hangjára. És az a tíz perc séta is, amikor hazafelé a hosszabbik úton ment, mert olyan jólesett.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Egy kavics az üveg alján elég kevésnek látszik. Érdemes másnap is visszatérni hozzá, akár csak annyival, hogy ma mit tennék bele? Idővel megtelik az üveg, és ha ránéz, a saját életéből jutnak eszébe történetek. Talán épp arról az átlagos kedd délutánról, amelyikről este még azt mondta volna, hogy aznap semmi különös nem történt.</p>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:48px"><a class="btn btn-ghost" href="#irasaim">Több írás</a><a class="btn btn-primary" href="#kapcsolat">Beszélgessünk</a></div>
 </section>
 </main>
-<main id="page-iras-3" data-title="Kiss Boglárka – Kis lépések, amelyek tényleg elmozdítanak" hidden>
+<main id="page-iras-3" data-title="Kiss Boglárka – Egy kétnapos kísérlet azokkal, akikkel egyébként is találkozol." hidden>
 <section style="max-width:820px;margin:0 auto;padding:clamp(40px,6vw,88px) clamp(20px,4vw,56px) clamp(24px,3vw,40px);box-sizing:border-box">
 <div style="display:flex;flex-direction:column;gap:24px">
 <a href="#irasaim" style="font-size:15px;font-weight:600;color:#9A4F6B;text-decoration:none" class="kc-c-acc">← Vissza az írásokhoz</a>
-<h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(34px,4.4vw,56px);line-height:1.15;letter-spacing:-0.01em">Kis lépések, amelyek tényleg elmozdítanak</h1>
+<h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(32px,4.2vw,52px);line-height:1.15;letter-spacing:-0.01em">Egy kétnapos kísérlet azokkal, akikkel egyébként is találkozol.</h1>
 <p style="margin:0;font-size:15.5px;color:#6B5560" class="kc-c-mut">2026. október 23. · Kiss Boglárka</p>
 </div>
 </section>
 <section style="max-width:820px;margin:0 auto;padding:0 clamp(20px,4vw,56px) clamp(56px,7vw,104px);box-sizing:border-box">
 <div class="art-hero" data-hide-empty><img data-base="iras-3" alt="" loading="lazy"></div>
 <div style="display:flex;flex-direction:column;gap:28px;border-top:1px solid #D4AF6A;padding-top:40px">
-<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Amikor változtatni szeretnénk az életünkön, hajlamosak vagyunk nagy lépésekben gondolkodni: új munka, új város, új életforma. Ezek a tervek lelkesítenek, de gyakran meg is bénítanak, mert olyan messzinek tűnik a cél, hogy el sem tudunk indulni felé. Így maradunk a tervezés és a halogatás között.</p>
-<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">A kis lépések ereje abban áll, hogy elég kicsik ahhoz, hogy ne ijesszenek meg, és elég valóságosak ahhoz, hogy érezhető változást hozzanak. Egy beszélgetés, amit eddig halogattunk, egy óra, amit csak magunkra szánunk, egy kérdés, amit végre felteszünk magunknak. Ezek nem látványosak, mégis megmozdítanak valamit.</p>
-<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Fontos, hogy a lépést mi magunk válasszuk meg, és ne mások mércéjéhez igazítsuk. Egy jó kérdés lehet: mi az a legkisebb dolog, amit ezen a héten meg tudok tenni, és amitől közelebb kerülök ahhoz, amit szeretnék? Ha erre őszinte választ találunk, a lépés általában már nem is tűnik nehéznek.</p>
-<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Idővel a kis lépések összeadódnak, és egyszer csak azt vesszük észre, hogy mást gondolunk magunkról. Nem azért, mert hirtelen megváltoztunk, hanem mert újra és újra bebizonyítottuk magunknak, hogy képesek vagyunk cselekedni. Ez a bizalom az, amire a nagyobb döntések is építhetők.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Van valaki, akivel szinte minden reggel ugyanannál az ajtónál szálltok fel a villamosra? A nevét sem tudod, de ha néhány napig nem látod, feltűnik, hogy hiányzik. Aztán hétfőn megint ott áll melletted. Felismeritek egymást, egy pillanatra össze is néztek, aztán mindketten elnéztek a másik válla fölött. Pedig ennyi reggel után már akár köszönhetnétek is egymásnak.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Az utóbbi időben azt veszem észre a környezetemben, hogy mi, magyarok, mintha egy kicsit el lennénk keseredve. Sokan járunk-kelünk a saját gondjainkba merülve, és nehezen szólítjuk meg egymást. Vannak kultúrák, ahol sokkal természetesebben elegyednek szóba az emberek. Amíg az eladó becsomagolja, amit kértél, megkérdezi, hogy telik a napod. Mire átnyújtja a csomagot, váltottatok három mondatot, talán még nevettetek is egyet. Nekem ebből hiányzik itthon egy kicsivel több.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Amikor arról beszélek, hogy az emberi kapcsolatainkon keresztül az életminőségünkön is javíthatunk, sokan rögtön a barátságokra gondolnak. Pedig lehet, hogy éppen annyi barátod van, amennyire vágysz. Engem most azok az emberek érdekelnek, akikkel amúgy is találkozol két baráti kávézás között. Akár mindennap.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Próbálj ki valamit egy-két napig. Akivel csak dolgod van, annál a szokásos köszönésen túl keress alkalmat még egy mondatra. A boltban nyugodtan szóba hozhatod az időjárást. Ha az edzőteremben a pultos lány pénteken mesélte, mennyire várja a hétvégi meccset, hétfőn kérdezd meg tőle, hogy „Na, nyertetek?” Ha az oviban megtetszik a dajka nénin a színes sál, amit visel, mondd is meg neki. Aztán hagyj időt a válaszra. Van, amikor egy mosoly fér bele, máskor még a győztes gólt is elmesélik neked.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Közben figyeld meg magatokat. Mi történik a másik arcával, amikor rájön, hogy emlékszel arra a meccsre? És te milyen kedvvel mész tovább az öltözőbe? Gondolj csak bele, neked milyen jólesik, amikor egy sietős reggelen valaki megkérdezi, hogy vagy, és meg is áll, hogy meghallgasson. Én erre szoktam azt mondani, hogy néha egy ilyen kis small talkkal „megcsináljuk egymás napját”.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Ez a fajta nyitottság a karrieredben is segíthet. Ha a kollégáiddal és a főnököddel időnként van pár percetek csak úgy beszélgetni, könnyebben megismerhetitek és megkedvelhetitek egymást. Közben az is szóba kerülhet, milyen feladatot próbálnál ki szívesen, és amikor legközelebb embert keresnek rá, te juthatsz eszükbe. Egy állásinterjún is jól jöhet, ha könnyen szóba elegyedsz másokkal. Már az első pár mondatnál oldottabb lehetsz, és a nyitottságoddal jó benyomást kelthetsz abban, aki veled szemben ül.</p>
+<p style="margin:0;font-size:19px;line-height:1.85;color:#3F2E38" class="kc-c-body">Ha a két nap végén azt veszed észre, hogy jólesett ez a pár beszélgetés, érdemes szokást csinálni belőle. Idővel azon kaphatod magad, hogy szívesebben indulsz el reggel. Kíváncsi vagy, mit szól majd a pultos lány a hétvégi visszavágóhoz. A megállóban pedig már messziről int neked az a nő, akivel hónapokig egymás válla fölött néztetek el. Ugyanazzal a villamossal mész, ugyanoda. Mégis más úgy felszállni rá, hogy valaki örül neked.</p>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:48px"><a class="btn btn-ghost" href="#irasaim">Több írás</a><a class="btn btn-primary" href="#kapcsolat">Beszélgessünk</a></div>
 </section>
@@ -1012,7 +860,7 @@ var VIDEOK=[
 <section class="legal">
 <h1>Foglalási és lemondási feltételek</h1>
 <p class="lnote">Hatályos: <mark class="phd">[DÁTUM]</mark>. Ez az oldal az időpontfoglalás előlegére és a lemondás szabályaira vonatkozik.</p>
-<div class="box"><p style="margin:0"><b>Röviden:</b> az időpont az előleg (<span class="kb-dep">5 000 Ft</span>) megérkezése után válik véglegessé. Ha megjelensz, az előleg teljes összege levonásra kerül a fizetendő díjból. Ha az alkalmat legkésőbb <span class="kb-cx">24</span> órával előtte lemondod, az előleget visszautalom vagy új időpontra beszámítom. Ha későn mondod le, vagy nem jelensz meg, az előleg nem jár vissza.</p></div>
+<div class="box"><p style="margin:0"><b>Röviden:</b> az első 30 perces beszélgetés ingyenes, ehhez nem kell előleget fizetned. A 60 perces coaching alkalom időpontja az előleg (<span class="kb-dep">5 000 Ft</span>) megérkezése után válik véglegessé. Ha megjelensz, az előleg teljes összege levonásra kerül a fizetendő díjból. Ha az alkalmat legkésőbb <span class="kb-cx">24</span> órával előtte lemondod, az előleget visszautalom vagy új időpontra beszámítom. Ha későn mondod le, vagy nem jelensz meg, az előleg nem jár vissza.</p></div>
 <h2>1. Hogyan lesz végleges a foglalás?</h2>
 <ol>
 <li>A honlapon kiválasztod az időpontot, és elküldöd az időpontkérést.</li>
@@ -1021,7 +869,7 @@ var VIDEOK=[
 <li>Ha az előleg a megadott határidőig nem érkezik meg, az időpontot felszabadítom, és más is lefoglalhatja.</li>
 </ol>
 <h2>2. Az előleg összege és elszámolása</h2>
-<p>Az előleg alkalmanként <span class="kb-dep">5 000 Ft</span>. Ha megjelensz az alkalmon, az előleg <b>teljes összege levonásra kerül a fizetendő díjból</b>. Például ha az alkalom díja 20 000 Ft, az előleg pedig 5 000 Ft, az alkalmon 15 000 Ft-ot kell fizetned.</p>
+<p>Az első 30 perces beszélgetés ingyenes, erre előleget nem kell fizetned. Ha nem tudsz eljönni, kérlek, jelezd előre. A 60 perces coaching alkalmak előlege alkalmanként <span class="kb-dep">5 000 Ft</span>. Ha megjelensz az alkalmon, az előleg <b>teljes összege levonásra kerül a fizetendő díjból</b>. Például ha az alkalom díja 25 000 Ft, az előleg pedig 5 000 Ft, az alkalmon 20 000 Ft-ot kell fizetned.</p>
 <p>Az előlegről, illetve a díjról a jogszabályoknak megfelelő számlát vagy bizonylatot állítok ki.</p>
 <h2>3. Lemondás és áthelyezés</h2>
 <ul>
@@ -1145,7 +993,7 @@ var VIDEOK=[
 <section id="idopont" class="kbk-section"><div class="kbk-section-in">
 <p class="kbk-kicker">Időpontfoglalás</p>
 <h2>Foglalj időpontot</h2>
-<p class="kbk-lead">Válassz egy szabad napot és kezdési időpontot, majd küldd el a kérésed. Az időpont <b>előleg (<span class="kb-dep">5 000 Ft</span>) megfizetésével</b> válik véglegessé: az előlegről e-mailben küldök fizetési tájékoztatót. Ha megjelensz, az előleg teljes összege levonásra kerül a fizetendő díjból. <a href="#foglalasi-feltetelek">Foglalási és lemondási feltételek</a></p>
+<p class="kbk-lead">Válassz egy szabad napot és kezdési időpontot, majd küldd el a kérésed. Az első 30 perces beszélgetés ingyenes. A 60 perces coaching alkalom időpontja <b>előleg (<span class="kb-dep">5 000 Ft</span>) megfizetésével</b> válik véglegessé: erről e-mailben küldök fizetési tájékoztatót. Ha megjelensz, az előleg teljes összege levonásra kerül a fizetendő díjból. <a href="#foglalasi-feltetelek">Foglalási és lemondási feltételek</a></p>
 <div id="kb-booking"></div>
 </div></section>
 </main>
@@ -1278,13 +1126,15 @@ route();
     extraBlocked:[],                // további zárt napok, pl. "2026-12-28" (áthelyezett munkanapok, szabadság)
     windows:{1:[['18:00','20:00']],2:[['18:00','20:00']],3:[['18:00','20:00']],4:[['18:00','20:00']],
              5:[['16:00','20:00']],6:[['09:00','16:00']],0:[['09:00','16:00']]},   // 0=vasárnap … 6=szombat
-    durations:[{min:60,label:'60 perc',price:'20 000 Ft'},{min:90,label:'90 perc',price:'25 000 Ft'}],
+    durations:[{min:30,label:'Első beszélgetés · 30 perc',price:'Ingyenes',deposit:''},{min:60,label:'Egyéni coaching · 60 perc',price:'25 000 Ft'}],
     deposit:'5 000 Ft', cancelHours:24, stepMin:30, lastDate:'2027-12-31', horizonDays:90, minNoticeHours:24, holidayBuffer:1
   };
   var CFG=Object.assign({},DEF,window.KB_BOOKING||{});
   document.querySelectorAll('.kb-dep').forEach(function(e){e.textContent=CFG.deposit});
   document.querySelectorAll('.kb-cx').forEach(function(e){e.textContent=CFG.cancelHours});
-  function depOf(){var d=CFG.durations.filter(function(x){return x.min===state.dur})[0];return (d&&d.deposit)||CFG.deposit}
+  function depOf(){var d=CFG.durations.filter(function(x){return x.min===state.dur})[0];return (d&&d.deposit!==undefined)?d.deposit:CFG.deposit}
+  function depBox(){var d=depOf();return d?'<div class="kbk-dep"><b>Előleg: '+d+'.</b> Az időpont az előleg megérkezése és az e-mailes visszaigazolás után válik véglegessé. Megjelenés esetén az előleg teljes összege levonásra kerül a fizetendő díjból. Ha az alkalmat legkésőbb '+CFG.cancelHours+' órával előtte lemondod, az előleget visszautalom vagy beszámítom, később lemondva vagy meg nem jelenéskor az nem jár vissza.</div>':'<div class="kbk-dep"><b>Az első beszélgetés ingyenes, előleget nem kell fizetned.</b> Az időpont az e-mailes visszaigazolással válik véglegessé. Ha mégsem tudsz eljönni, kérlek, jelezd legalább '+CFG.cancelHours+' órával előtte.</div>'}
+  function termsTxt(){return depOf()?'Elolvastam a <a href="#foglalasi-feltetelek" target="_blank" rel="noopener">Foglalási és lemondási feltételeket</a>, és tudomásul veszem az előlegfizetési kötelezettséget.':'Elolvastam a <a href="#foglalasi-feltetelek" target="_blank" rel="noopener">Foglalási és lemondási feltételeket</a>.'}
   var MONTHS=['január','február','március','április','május','június','július','augusztus','szeptember','október','november','december'];
   var DAYS=['vasárnap','hétfő','kedd','szerda','csütörtök','péntek','szombat'];
   var root=document.getElementById('kb-booking'); if(!root) return;
@@ -1401,12 +1251,12 @@ route();
       '<label>E-mail <b class="kbk-req">(kötelező)</b><input type="email" name="email" autocomplete="email" required aria-required="true"></label>'+
       '<label>Telefonszám<input type="tel" name="phone" autocomplete="tel"></label>'+
       '<label>Miben szeretnél beszélgetni?<textarea name="message"></textarea></label>'+
-      '<div class="kbk-dep"><b>Előleg: '+depOf()+'.</b> Az időpont az előleg megérkezése és az e-mailes visszaigazolás után válik véglegessé. Megjelenés esetén az előleg teljes összege levonásra kerül a fizetendő díjból. Ha az alkalmat legkésőbb '+CFG.cancelHours+' órával előtte lemondod, az előleget visszautalom vagy beszámítom, később lemondva vagy meg nem jelenéskor az nem jár vissza.</div>'+
-      '<label class="chk"><input type="checkbox" name="terms" required aria-required="true"><span>Elolvastam a <a href="#foglalasi-feltetelek" target="_blank" rel="noopener">Foglalási és lemondási feltételeket</a>, és tudomásul veszem az előlegfizetési kötelezettséget. <b class="kbk-req">(kötelező)</b></span></label>'+
+      depBox()+
+      '<label class="chk"><input type="checkbox" name="terms" required aria-required="true"><span>'+termsTxt()+' <b class="kbk-req">(kötelező)</b></span></label>'+
       '<label class="chk"><input type="checkbox" name="consent" required aria-required="true"><span>Elolvastam az <a href="#adatkezeles" target="_blank" rel="noopener">Adatkezelési tájékoztatót</a>, és hozzájárulok, hogy a megadott adataimat az időpont egyeztetéséhez és a foglalás kezeléséhez felhasználják. <b class="kbk-req">(kötelező)</b></span></label>'+
       '<button class="kbk-btn" type="submit" disabled>Időpontot kérek</button>'+
       '<p class="kbk-note kbk-hint">A gomb akkor lesz aktív, ha megadtad a neved és egy érvényes e-mail címet, és bejelölted mindkét jelölőnégyzetet.</p>'+
-      '<p class="kbk-note">Ez egy időpontkérés. A foglalás akkor válik véglegessé, ha az előleg megérkezett, és e-mailben visszaigazoltam.</p><div id="kbk-out" aria-live="polite"></div></form>'}
+      '<p class="kbk-note">Ez egy időpontkérés. A foglalás végleges időpontját e-mailben igazolom vissza.</p><div id="kbk-out" aria-live="polite"></div></form>'}
     panel.innerHTML=h;
     panel.querySelectorAll('.kbk-slot').forEach(function(b){b.onclick=function(){state.slot=+b.getAttribute('data-s');renderPanel();var f=$('kbk-form');if(f)f.scrollIntoView({block:'nearest',behavior:'smooth'})}});
     var f=$('kbk-form');if(f){f.onsubmit=submit;var cb=f.elements.consent,tb=f.elements.terms,sb=f.querySelector('.kbk-btn'),hint=f.querySelector('.kbk-hint');
@@ -1425,13 +1275,13 @@ route();
     if(!f.elements.terms.checked){f.elements.terms.closest('.chk').classList.add('bad');return err('A küldéshez kérlek, jelöld be a foglalási feltételek és az előleg elfogadását.')}
     if(!f.elements.consent.checked){f.elements.consent.closest('.chk').classList.add('bad');return err('A küldéshez kérlek, jelöld be az adatkezelési hozzájárulást.')}
     var rec={date:state.sel,start:hm(state.slot),end:hm(state.slot+state.dur)};
-    var txt='Időpontkérés\nIdőpont: '+nice(state.sel)+', '+rec.start+'–'+rec.end+' ('+state.dur+' perc)\nNév: '+v('name')+'\nE-mail: '+v('email')+'\nTelefon: '+(v('phone')||'-')+'\nÜzenet: '+(v('message')||'-')+'\nElőleg: '+depOf()+' – a foglalási feltételeket és az előlegfizetési kötelezettséget tudomásul vettem.\nAdatkezelési hozzájárulás: megadva.';
+    var txt='Időpontkérés\nIdőpont: '+nice(state.sel)+', '+rec.start+'–'+rec.end+' ('+state.dur+' perc)\nNév: '+v('name')+'\nE-mail: '+v('email')+'\nTelefon: '+(v('phone')||'-')+'\nÜzenet: '+(v('message')||'-')+(depOf()?'\nElőleg: '+depOf()+' – a foglalási feltételeket és az előlegfizetési kötelezettséget tudomásul vettem.':'\nIngyenes első beszélgetés, előleg nélkül. A foglalási feltételeket tudomásul vettem.')+'\nAdatkezelési hozzájárulás: megadva.';
     function done(){pending.push(rec);try{localStorage.setItem('kbk_pending',JSON.stringify(pending))}catch(x){}
-      state.slot=null;renderCal();renderPanel();panel.insertAdjacentHTML('beforeend','<div class="kbk-msg ok">Köszönöm, megkaptam az időpontkérésed. Hamarosan e-mailben küldöm a fizetési tájékoztatót az előlegről. A foglalás akkor válik véglegessé, ha az előleg megérkezett, és visszaigazoltam.</div>')}
+      state.slot=null;renderCal();renderPanel();panel.insertAdjacentHTML('beforeend','<div class="kbk-msg ok">Köszönöm, megkaptam az időpontkérésed. '+(depOf()?'Hamarosan e-mailben küldöm a fizetési tájékoztatót az előlegről. A foglalás akkor válik véglegessé, ha az előleg megérkezett, és visszaigazoltam.':'A foglalás akkor válik véglegessé, ha e-mailben visszaigazoltam.')+'</div>')}
     function fallback(){
       if(/@/.test(CFG.email)){
         window.location.href='mailto:'+CFG.email+'?subject='+encodeURIComponent('Időpontkérés – '+nice(state.sel)+' '+rec.start)+'&body='+encodeURIComponent(txt);
-        msg('info','Megnyílt az e-mail programod a kész üzenettel. Küldd el, hogy a kérés megérkezzen. Ezután e-mailben küldöm a fizetési tájékoztatót az előlegről.');
+        msg('info','Megnyílt az e-mail programod a kész üzenettel. Küldd el, hogy a kérés megérkezzen.'+(depOf()?' Ezután e-mailben küldöm a fizetési tájékoztatót az előlegről.':'')+'');
       }else{
         msg('info','A küldés még nincs beállítva. A kérésed szövege:\n\n'+txt)}}
     if(CFG.endpoint){
