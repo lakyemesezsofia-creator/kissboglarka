@@ -366,6 +366,47 @@ html.kb-soon #kbCookie{display:none}
 :root[data-theme="dark"] .kbk-mapph{background:#43313B;color:#FBF8F5}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .kbk-mapph{background:#43313B;color:#FBF8F5}}
 
+
+/* ===== v8 ===== */
+@media(min-width:1001px){.vsocial{padding:28px;gap:14px}.vsocial h2{font-size:25px;line-height:1.2}.vsocial p{font-size:15.5px;line-height:1.6}}
+.vrow{grid-template-columns:minmax(240px,1fr) 816px}
+.vcarw{flex-direction:row;align-items:stretch;gap:12px}
+.vcarw>button{align-self:center;width:44px;height:44px;border-radius:50%;border:1.5px solid #8E4A68;background:transparent;color:#8E4A68;font-size:24px;line-height:1;cursor:pointer;transition:background .25s,color .25s,border-color .25s;padding:0}
+.vcarw>button:hover{background:#4A2F3D;color:#FBF8F5;border-color:#4A2F3D}
+:root[data-theme="dark"] .vcarw>button{color:#E8B0C8;border-color:#C98CAA}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .vcarw>button{color:#E8B0C8;border-color:#C98CAA}}
+.vcar .vstory{flex:0 0 340px;width:340px}
+.vcar{flex:1 1 auto;min-width:0}
+.vcarw>.vp,.vcarw>.vn{flex:none}
+@media(max-width:1000px){.vrow{grid-template-columns:1fr}.vcar .vstory{flex-basis:min(340px,78%);width:min(340px,78%)}}
+@media(max-width:560px){.vcarw{gap:6px}.vcarw>.vp,.vcarw>.vn{width:36px;height:36px}}
+
+
+/* ===== v9: Kapcsolat lábléc két hasábban ===== */
+@media(min-width:801px){
+body[data-page="kapcsolat"] #site-footer{display:grid!important;grid-template-columns:1fr 1fr!important;grid-template-rows:auto auto!important;gap:0 clamp(40px,6vw,96px)!important;align-items:start!important}
+body[data-page="kapcsolat"] #site-footer>div:nth-child(2){grid-column:1!important;grid-row:1/3!important}
+body[data-page="kapcsolat"] #site-footer>div:nth-child(3){grid-column:2!important;grid-row:1!important;flex:none!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:10px!important;border-top:0!important;border-left:1px solid #D4AF6A!important;padding:4px 0 0 clamp(28px,4vw,56px)!important;font-size:16px!important}
+body[data-page="kapcsolat"] #site-footer>div:nth-child(3)>span{display:none!important}
+body[data-page="kapcsolat"] #site-footer>div:nth-child(4){grid-column:2!important;grid-row:2!important;flex:none!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:8px!important;border-left:1px solid #D4AF6A!important;padding:22px 0 0 clamp(28px,4vw,56px)!important;font-size:14.5px!important}
+body[data-page="kapcsolat"] #site-footer>div:nth-child(4)::after{content:"© 2026 Kiss Boglárka"!important;margin-top:14px!important;color:#DCCDD2!important}
+}
+
+
+/* ===== v10 ===== */
+#kbCookie{max-width:480px;left:16px;right:auto;margin:0;background:#F6EEE9;color:#3A2A33;border:1px solid #E6D8D0;box-shadow:0 4px 14px rgba(58,42,51,.14);padding:16px 18px;font-size:14px;line-height:1.55}
+#kbCookie p{margin:0 0 12px}
+.kbc-row{gap:8px}
+.kbc-b{min-height:40px;padding:0 20px;font-size:14.5px;border:1.5px solid #8E4A68;background:#8E4A68;color:#fff}
+.kbc-b[data-a="no"]{background:transparent;color:#4A2F3D}
+.kbc-b:hover,.kbc-b:focus-visible{background:#4A2F3D;color:#FBF8F5;border-color:#4A2F3D}
+@media(max-width:560px){#kbCookie{left:12px;right:12px;max-width:none}}
+:root[data-theme="dark"] #kbCookie{background:#4A3843;color:#FBF8F5;border-color:#5E4856}
+:root[data-theme="dark"] .kbc-b[data-a="no"]{color:#FBF8F5;border-color:#C98CAA}
+:root[data-theme="dark"] .kbc-b[data-a="yes"]{background:#8E4A68;border-color:#8E4A68}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) #kbCookie{background:#4A3843;color:#FBF8F5;border-color:#5E4856}:root:not([data-theme="light"]) .kbc-b[data-a="no"]{color:#FBF8F5;border-color:#C98CAA}}
+@media(min-width:1001px){.vsocial{padding:24px;gap:12px}.vsocial h2{font-size:22px;line-height:1.2}.vsocial p{font-size:14.5px;line-height:1.55}.vsocial .btn{min-height:44px;padding:0 22px;font-size:15px}.vcarw{gap:8px}}
+
 /* ===== Videók és írások (új elrendezés) ===== */
 picture{display:block;line-height:0}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px 32px}
@@ -634,7 +675,7 @@ window.KB_C=(function(){
   function reject(){var was=get();put('no');hide();if(was==='yes')location.reload()}
   function show(){
     if(bn)return;bn=document.createElement('div');bn.id='kbCookie';bn.setAttribute('role','dialog');bn.setAttribute('aria-label','Süti-beállítások');
-    bn.innerHTML='<p>Az oldal saját sütiket nem használ. A videók (Facebook / Meta) és a térkép (Google) megjelenítéséhez viszont külső szolgáltatók tartalmát kell betölteni, amelyek saját sütiket helyezhetnek el, és megkapják az IP-címedet. Elfogadod, hogy ezek betöltődjenek? Részletek: <a href="#adatkezeles">Adatkezelési tájékoztató</a>.</p><div class="kbc-row"><button type="button" class="kbc-b" data-a="yes">Elfogadom</button><button type="button" class="kbc-b" data-a="no">Nem fogadom el</button></div>';
+    bn.innerHTML='<p>A videók (Facebook) és a térkép (Google) külső sütiket használhatnak. Betöltsük őket? <a href="#adatkezeles">Részletek</a></p><div class="kbc-row"><button type="button" class="kbc-b" data-a="yes">Elfogadom</button><button type="button" class="kbc-b" data-a="no">Nem fogadom el</button></div>';
     bn.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.getAttribute('data-a')==='yes')accept();else reject()});
     document.body.appendChild(bn);
   }
@@ -844,7 +885,7 @@ var VIDEOK=[
   var track=document.createElement('div');track.className='vcar';track.setAttribute('role','region');track.setAttribute('aria-label','Rövid videók');
   var nav=document.createElement('div');nav.className='vnav';
   nav.innerHTML='<button type="button" class="vp" aria-label="Előző videó">&#8249;</button><button type="button" class="vn" aria-label="Következő videó">&#8250;</button>';
-  cw.appendChild(track);cw.appendChild(nav);
+  var pv0=nav.querySelector('.vp'),nx0=nav.querySelector('.vn');cw.appendChild(pv0);cw.appendChild(track);cw.appendChild(nx0);
   VIDEOK.forEach(function(v,i){
     var story=v.forma==='story';
     var c=document.createElement('div');c.className='vcard'+(story?' vstory':' vfeat');
@@ -887,11 +928,11 @@ var VIDEOK=[
     (story?track:g).appendChild(c);
   });
   var sb=document.createElement('aside');sb.className='vsocial';
-  sb.innerHTML='<h2>Már majdnem magadra ismertél, de még bizonytalan vagy?</h2><p>Nézz bele a rövidebb videóimba is!</p><p style="display:flex;flex-wrap:wrap;gap:12px"><a class="soc" href="https://www.facebook.com/kissboglarkacoach" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="5 3 14 19" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.7c0-.9.3-1.5 1.5-1.5h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.3H8v3h2.6V21z"/></svg></a><a class="soc" href="https://www.instagram.com/kissboglarka_coach/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></p><p>Ha szívesebben írnál, küldj egy e-mailt arról, milyen élethelyzetben vagy, vagy miben szeretnél segítséget kapni. Nem kell kész válaszokkal érkezned, elég, ha leírod az első mondatot.</p><p><a class="btn btn-light" href="mailto:kapcsolat@kissboglarkacoach.hu">E-mailt írok</a></p><p style="font-size:15px">kapcsolat@kissboglarkacoach.hu</p>';
+  sb.innerHTML='<h2>Szívesen inspirálódnál, vagy tanulnál valami újat néhány perc alatt?</h2><p>Közösségi felületeimen rövid videókkal és ingyenes, a gyakorlatban is hasznosítható tanácsokkal várlak. Találkozzunk ott is!</p><p style="display:flex;flex-wrap:wrap;gap:12px"><a class="soc" href="https://www.facebook.com/kissboglarkacoach" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="5 3 14 19" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.7c0-.9.3-1.5 1.5-1.5h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.3H8v3h2.6V21z"/></svg></a><a class="soc" href="https://www.instagram.com/kissboglarka_coach/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></p><p>Ha szívesen írnál nekem, küldj egy e-mailt arról, milyen élethelyzetben vagy, vagy miben szeretnél segítséget kapni. Nem kell kész válaszokkal érkezned, elég, ha leírod az első mondatot.</p><p><a class="btn btn-light" href="mailto:kapcsolat@kissboglarkacoach.hu">E-mailt írok</a></p>';
   row.appendChild(sb);row.appendChild(cw);g.appendChild(row);
-  var pv=nav.querySelector('.vp'),nx=nav.querySelector('.vn');
+  var pv=cw.querySelector('.vp'),nx=cw.querySelector('.vn');
   function step(){var it=track.firstElementChild;return it?it.offsetWidth+24:300}
-  function sync(){pv.disabled=track.scrollLeft<4;nx.disabled=track.scrollLeft+track.clientWidth>=track.scrollWidth-4}
+  function sync(){pv.style.visibility=track.scrollLeft<4?'hidden':'visible';nx.style.visibility=track.scrollLeft+track.clientWidth>=track.scrollWidth-4?'hidden':'visible'}
   pv.addEventListener('click',function(){track.scrollBy({left:-step(),behavior:'smooth'})});
   nx.addEventListener('click',function(){track.scrollBy({left:step(),behavior:'smooth'})});
   track.addEventListener('scroll',sync);window.addEventListener('resize',sync);setTimeout(sync,300);
