@@ -1503,7 +1503,10 @@ route();
     if(CFG.endpoint&&CFG.accessKey&&CFG.accessKey.indexOf('IDE_')!==0){
       btn.disabled=true;
       fetch(CFG.endpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:CFG.accessKey,subject:subj,from_name:'Kiss Boglárka honlap',name:v('name'),email:v('email'),replyto:v('email'),phone:v('phone'),message:txt,botcheck:''})})
-        .then(function(r){return r.json()}).then(function(j){if(!j||!j.success)throw new Error((j&&j.message)||'A küldés nem sikerült');done()}).catch(function(err){console.warn('Űrlap küldési hiba:',err&&err.message?err.message:err);upd();fallback()});
+        .then(function(r){return r.json()}).then(function(j){if(!j||!j.success)throw new Error((j&&j.message)||'A küldés nem sikerült');done()}).catch(function(err){var why=(err&&err.message)?err.message:String(err);console.warn('Űrlap küldési hiba:',why);upd();
+        out.textContent='';var d=document.createElement('div');d.className='kbk-msg err';
+        d.appendChild(document.createTextNode('Az automatikus küldés most nem sikerült (hiba: '+why+'). Kérlek, küldd el az üzenetet e-mailben: '));
+        var l=document.createElement('a');l.href='mailto:'+CFG.email+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(txt);l.textContent='üzenet megnyitása az e-mail programban';d.appendChild(l);out.appendChild(d)});
     }else fallback();
   });
 })();
