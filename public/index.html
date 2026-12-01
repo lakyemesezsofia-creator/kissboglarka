@@ -1162,6 +1162,7 @@ var VIDEOK=[
 <h2>3. Kik kapják meg az adatokat?</h2>
 <ul>
 <li><b>Zoho Mail</b> (Zoho Corporation): az kapcsolat@kissboglarkacoach.hu címre érkező és onnan küldött e-mailek (időpont-egyeztetés, kapcsolatfelvétel, az űrlapról érkező üzenetek) fogadása és tárolása.</li>
+<li><b>Web3Forms</b>: az időpontkérő űrlap elküldésekor ez a szolgáltatás továbbítja az űrlap tartalmát (név, e-mail-cím, telefonszám, üzenet) az kapcsolat@kissboglarkacoach.hu címre. A továbbítás céljából átmenetileg kezeli az adatokat.</li>
 <li><b>Cloudflare, Inc.</b>: a weboldal kiszolgálása (tárhely, hálózat). A kiszolgálás során technikai adatok (pl. IP-cím) keletkeznek.</li>
 <li><b>GitHub, Inc.</b>: a weboldal forráskódjának tárolása. Személyes adatot a kód nem tartalmaz.</li>
 <li><b>Rackhost Zrt.</b>: domain-regisztráció.</li>
@@ -1377,10 +1378,50 @@ route();
   onScroll();
 })();
 </script>
+<style>
+/* űrlap finomítás */
+#kbk-fields{display:flex;flex-direction:column;gap:0}
+#kbk-fields[hidden]{display:none}
+.kbk-form label:not(.chk){gap:4px;margin:0 0 22px}
+.kbk-form .chk{margin:0 0 10px}
+.kbk-form label .lb{margin:0}
+.kbk-tq{margin:0 0 8px}
+.kbk-types{gap:8px;margin:0 0 10px}
+.kbk-pn{font-style:italic;margin:0 0 22px}
+.kbk-dep{margin:0 0 22px;padding:0}
+.kbk-dep details{display:block}
+.kbk-dep summary{cursor:pointer;list-style:none;padding:12px 40px 12px 14px;position:relative}
+.kbk-dep summary::-webkit-details-marker{display:none}
+.kbk-dep summary::after{content:"";position:absolute;right:16px;top:50%;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.kbk-dep details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.kbk-dep summary:focus-visible{outline:2px solid #4A2F3D;outline-offset:2px;border-radius:10px}
+.kbk-dep details p{margin:0;padding:0 14px 14px;font-size:14.5px;line-height:1.6}
+.kbk-form{gap:0}
+.kbk-panel p.kbk-tq{margin:0 0 8px}
+.kbk-panel p.kbk-pn{margin:0 0 22px}
+.kbk-btn{margin-top:18px}
+.kbk-panel p.kbk-star{margin:30px 0 16px}
+</style>
+<style>
+.kbm-ov{position:fixed;inset:0;z-index:100000;background:rgba(58,42,51,.55);display:flex;align-items:center;justify-content:center;padding:20px;overflow:auto}
+.kbm-box{position:relative;max-width:480px;width:100%;box-sizing:border-box;background:#FBF8F5;color:#3A2A33;border:1px solid #E3C9D2;border-radius:20px;padding:34px 30px 28px;box-shadow:0 18px 50px rgba(58,42,51,.3);text-align:left;font-size:16px;line-height:1.6}
+.kbm-box h2{margin:0 0 14px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:28px;line-height:1.2}
+.kbm-box p{margin:0 0 12px}.kbm-s{font-style:italic}
+.kbm-x{position:absolute;top:10px;right:14px;border:0;background:none;font-size:30px;line-height:1;color:inherit;cursor:pointer;padding:4px 8px}
+.kbm-f{margin:18px 0 20px;padding-top:16px;border-top:1px solid #E3C9D2;font-size:14.5px}
+.kbm-i{display:flex;gap:12px}
+.kbm-a{width:42px;height:42px;border:1.5px solid #8E4A68;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#8E4A68;text-decoration:none}
+.kbm-a svg{width:20px;height:20px}.kbm-a:hover,.kbm-a:focus-visible{background:#8E4A68;color:#fff}
+.kbm-ok{display:block;width:100%;box-sizing:border-box;border:0;border-radius:999px;background:#8E4A68;color:#fff;font:600 16px Montserrat,system-ui,sans-serif;padding:14px 24px;cursor:pointer}.kbm-ok:hover,.kbm-ok:focus-visible{background:#3A2A33}
+:root[data-theme="dark"] .kbm-box{background:#4A2F3D;color:#FBF8F5;border-color:#6B4A5A}
+:root[data-theme="dark"] .kbm-a{border-color:#D4AF6A;color:#D4AF6A}
+:root[data-theme="dark"] .kbm-a:hover{background:#D4AF6A;color:#3A2A33}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .kbm-box{background:#4A2F3D;color:#FBF8F5;border-color:#6B4A5A}:root:not([data-theme="light"]) .kbm-a{border-color:#D4AF6A;color:#D4AF6A}}
+</style>
 <script>window.KB_BOOKING=window.KB_BOOKING||{};
 /* Időpontkérő űrlap – Kiss Boglárka. Beállítások a window.KB_BOOKING objektummal felülírhatók (email, endpoint, deposit, cancelHours). */
 (function(){
-  var DEF={email:'kapcsolat@kissboglarkacoach.hu',endpoint:'',deposit:'5 000 Ft',cancelHours:24};
+  var DEF={email:'kapcsolat@kissboglarkacoach.hu',endpoint:'https://api.web3forms.com/submit',accessKey:'1ad60cfc-b9f2-4bb6-8379-374a967013f9',deposit:'5 000 Ft',cancelHours:24};
   var CFG=Object.assign({},DEF,window.KB_BOOKING||{});
   document.querySelectorAll('.kb-dep').forEach(function(e){e.textContent=CFG.deposit});
   document.querySelectorAll('.kb-cx').forEach(function(e){e.textContent=CFG.cancelHours});
@@ -1422,12 +1463,30 @@ route();
     fields.hidden=false;out.textContent='';
     var d=cur.deposit;
     document.getElementById('kbk-dep').innerHTML=d?
-      '<b>Előleg: '+d+'.</b> Az időpontot az előleg megérkezése és az e-mailes visszaigazolás után erősítem meg véglegesen. Megjelenés esetén az előleg teljes összege levonásra kerül a fizetendő díjból. Ha az alkalmat legkésőbb '+CFG.cancelHours+' órával előtte lemondod, az előleget visszautalom vagy beszámítom, később lemondva vagy meg nem jelenéskor az nem jár vissza.'
-      :'<b>Az első beszélgetés ingyenes, előleget nem kell fizetned.</b> Az időpontot e-mailben egyeztetjük. Ha mégsem tudsz eljönni, kérlek, jelezd legalább '+CFG.cancelHours+' órával előtte.';
+      '<details><summary><b>Előleg: '+d+'.</b></summary><p>Az időpontot az előleg megérkezése és az e-mailes visszaigazolás után erősítem meg véglegesen. Megjelenés esetén az előleg teljes összege levonásra kerül a fizetendő díjból. Ha az alkalmat legkésőbb '+CFG.cancelHours+' órával előtte lemondod, az előleget visszautalom vagy beszámítom, később lemondva vagy meg nem jelenéskor az nem jár vissza.</p></details>'
+      :'<details><summary><b>Az első beszélgetés ingyenes, előleget nem kell fizetned.</b></summary><p>Az időpontot e-mailben egyeztetjük. Ha mégsem tudsz eljönni, kérlek, jelezd legalább '+CFG.cancelHours+' órával előtte.</p></details>';
     document.getElementById('kbk-terms').innerHTML='Elolvastam a <a href="#foglalasi-feltetelek" target="_blank" rel="noopener">Foglalási és lemondási feltételeket</a>'+(d?', és tudomásul veszem az előlegfizetési kötelezettséget.':'.')+' '+REQ;
   }
   f.addEventListener('input',upd);f.addEventListener('change',upd);
   function msg(c,t){out.textContent='';var d=document.createElement('div');d.className='kbk-msg '+c;d.textContent=t;out.appendChild(d)}
+  function thanks(nm,dep){
+    var o=document.createElement('div');o.className='kbm-ov';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-labelledby','kbm-t');
+    var h='<div class="kbm-box"><button type="button" class="kbm-x" aria-label="Bezárás">&times;</button><h2 id="kbm-t"></h2>'+
+     '<p>Az üzeneted sikeresen elküldted. Igyekszem 24 órán belül válaszolni, addig is köszönöm a türelmedet.</p>'+
+     (dep?'<p>Az előlegről szóló fizetési tájékoztatót e-mailben küldöm, és annak megérkezése után erősítem meg véglegesen az időpontot.</p>':'')+
+     '<p>Alig várom a közös munkát!</p><p class="kbm-s">Üdvözlettel,<br>Bogi</p>'+
+     '<div class="kbm-f"><p>Addig is kövesd a tartalmaimat:</p><p class="kbm-i">'+
+     '<a class="kbm-a" href="https://www.facebook.com/kissboglarkacoach" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="5 3 14 19" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.7c0-.9.3-1.5 1.5-1.5h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.3H8v3h2.6V21z"/></svg></a>'+
+     '<a class="kbm-a" href="https://www.instagram.com/kissboglarka_coach/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></p></div>'+
+     '<button type="button" class="kbm-ok">Bezárás</button></div>';
+    o.innerHTML=h;o.querySelector('#kbm-t').textContent='Kedves '+(nm||'Látogató')+'!';
+    var last=document.activeElement;
+    function close(){document.removeEventListener('keydown',key);o.remove();if(last&&last.focus)last.focus()}
+    function key(e){if(e.key==='Escape')close()}
+    o.addEventListener('click',function(e){if(e.target===o)close()});
+    o.querySelector('.kbm-x').addEventListener('click',close);o.querySelector('.kbm-ok').addEventListener('click',close);
+    document.addEventListener('keydown',key);document.body.appendChild(o);o.querySelector('.kbm-ok').focus();
+  }
   f.addEventListener('submit',function(e){
     e.preventDefault();
     if(v('website'))return; /* levélszemét-csapda */
@@ -1436,15 +1495,15 @@ route();
       (cur.deposit?'\nElőleg: '+cur.deposit+' – a foglalási feltételeket és az előlegfizetési kötelezettséget tudomásul vettem.':'\nIngyenes első beszélgetés, előleg nélkül. A foglalási feltételeket tudomásul vettem.')+'\nAdatkezelési hozzájárulás: megadva.';
     var subj='Időpontkérés – '+cur.name;
     var dep=cur.deposit;
-    function done(){msg('ok','Köszönöm, megkaptam az időpontkérésed. Az időpontot e-mailben egyeztetjük.'+(dep?' Hamarosan küldöm a fizetési tájékoztatót az előlegről, és annak megérkezése után erősítem meg véglegesen.':''));f.reset();fields.hidden=true;cur=null;Array.prototype.forEach.call(tw.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed','false')});upd()}
+    function done(){var nm=v('name');thanks(nm,dep);out.textContent='';f.reset();fields.hidden=true;cur=null;Array.prototype.forEach.call(tw.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed','false')});upd()}
     function fallback(){
       window.location.href='mailto:'+CFG.email+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(txt);
       msg('info','Megnyílt az e-mail programod a kész üzenettel. Küldd el, hogy a kérés megérkezzen.'+(dep?' Ezután e-mailben küldöm a fizetési tájékoztatót az előlegről.':''));
     }
-    if(CFG.endpoint){
+    if(CFG.endpoint&&CFG.accessKey&&CFG.accessKey.indexOf('IDE_')!==0){
       btn.disabled=true;
-      fetch(CFG.endpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:v('name'),email:v('email'),phone:v('phone'),message:txt,_subject:subj})})
-        .then(function(r){if(!r.ok)throw 0;done()}).catch(function(){upd();fallback()});
+      fetch(CFG.endpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:CFG.accessKey,subject:subj,from_name:'Kiss Boglárka honlap',name:v('name'),email:v('email'),replyto:v('email'),phone:v('phone'),message:txt,botcheck:''})})
+        .then(function(r){return r.json()}).then(function(j){if(!j||!j.success)throw 0;done()}).catch(function(){upd();fallback()});
     }else fallback();
   });
 })();
