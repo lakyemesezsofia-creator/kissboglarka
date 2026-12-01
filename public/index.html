@@ -390,6 +390,21 @@ html.kb-soon #kbCookie{display:none}
 @media(max-width:1000px){.vrow{grid-template-columns:1fr}.vcar .vstory{flex-basis:267px;width:267px}}
 
 @media(min-width:1001px){.vsocial{padding:20px 24px;gap:10px}.vsocial h2{font-size:21px}.vsocial p{font-size:14px;line-height:1.5}.vsocial .soc{width:40px;height:40px}}
+/* ===== v10 (süti-sáv) ===== */
+#kbCookie{max-width:480px;left:16px;right:auto;margin:0;color:#3A2A33;padding:16px 18px;font-size:14px;line-height:1.55}
+#kbCookie p{margin:0 0 12px}
+.kbc-row{gap:8px}
+.kbc-b{min-height:40px;padding:0 20px;font-size:14.5px;border:1.5px solid #8E4A68;background:#8E4A68;color:#fff}
+.kbc-b[data-a="no"]{background:transparent;color:#4A2F3D}
+.kbc-b:hover,.kbc-b:focus-visible{background:#4A2F3D;color:#FBF8F5;border-color:#4A2F3D}
+@media(max-width:560px){#kbCookie{left:12px;right:12px;max-width:none}}
+:root[data-theme="dark"] #kbCookie{color:#FBF8F5}
+:root[data-theme="dark"] .kbc-b[data-a="no"]{color:#FBF8F5;border-color:#C98CAA}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) #kbCookie{color:#FBF8F5}:root:not([data-theme="light"]) .kbc-b[data-a="no"]{color:#FBF8F5;border-color:#C98CAA}}
+/* ===== v12 ===== */
+#kbCookie{background:#E9D3D8;border:1.5px solid #8E4A68;box-shadow:0 8px 24px rgba(58,42,51,.30)}
+:root[data-theme="dark"] #kbCookie{background:#5A4551;border-color:#C98CAA}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) #kbCookie{background:#5A4551;border-color:#C98CAA}}
 /* ===== Videók és írások (új elrendezés) ===== */
 picture{display:block;line-height:0}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px 32px}
@@ -918,7 +933,7 @@ var VIDEOK=[
   function sync(){pv.style.visibility=track.scrollLeft<4?'hidden':'visible';nx.style.visibility=track.scrollLeft+track.clientWidth>=track.scrollWidth-4?'hidden':'visible'}
   pv.addEventListener('click',function(){track.scrollBy({left:-step(),behavior:'smooth'})});
   nx.addEventListener('click',function(){track.scrollBy({left:step(),behavior:'smooth'})});
-  track.addEventListener('scroll',sync);window.addEventListener('resize',sync);setTimeout(sync,300);
+  track.addEventListener('scroll',sync);window.addEventListener('resize',sync);window.addEventListener('hashchange',function(){setTimeout(sync,100);setTimeout(sync,600)});if(window.ResizeObserver){new ResizeObserver(sync).observe(track)}setTimeout(sync,300);
 })();
 </script>
 <section style="background:#4A2F3D;color:#FBF8F5" class="kc-bg-deep"><div style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,88px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:40px 72px;align-items:center;justify-content:space-between"><div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:22px;align-items:flex-start"><p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.8vw,48px);line-height:1.15;letter-spacing:-0.01em">Ha eljött az ideje, beszélgessünk!</p><p style="margin:0;font-size:20px;line-height:1.6;color:#F3E4E6">Az első 30 perces alkalom ingyenes!</p><div style="display:flex;flex-wrap:wrap;gap:14px"><a class="btn btn-light" href="#idopont">Időpontot kérek</a><a class="btn btn-outline-light" href="#miben-segithetek">Megnézem a szolgáltatásokat</a></div></div><div class="dk-contact" style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:8px;font-size:16px;line-height:1.6;color:#F3E4E6">
