@@ -405,6 +405,13 @@ html.kb-soon #kbCookie{display:none}
 #kbCookie{background:#E9D3D8;border:1.5px solid #8E4A68;box-shadow:0 8px 24px rgba(58,42,51,.30)}
 :root[data-theme="dark"] #kbCookie{background:#5A4551;border-color:#C98CAA}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) #kbCookie{background:#5A4551;border-color:#C98CAA}}
+/* ===== v14 ===== */
+@media(min-width:1001px){
+.vsocial{justify-content:space-between!important;gap:0!important;padding:30px 30px!important}
+.vsocial h2{font-size:24px!important;line-height:1.22!important;margin:0 0 14px!important}
+.vsocial p{font-size:15px!important;line-height:1.55!important;margin:0}
+.vsocial .soc{width:42px;height:42px}
+}
 /* ===== Videók és írások (új elrendezés) ===== */
 picture{display:block;line-height:0}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px 32px}
@@ -926,7 +933,7 @@ var VIDEOK=[
     (story?track:g).appendChild(c);
   });
   var sb=document.createElement('aside');sb.className='vsocial';
-  sb.innerHTML='<h2>Szívesen inspirálódnál, vagy tanulnál valami újat néhány perc alatt?</h2><p>Közösségi felületeimen rövid videókkal és ingyenes, a gyakorlatban is hasznosítható tanácsokkal várlak. Találkozzunk ott is!</p><p style="display:flex;flex-wrap:wrap;gap:12px"><a class="soc" href="https://www.facebook.com/kissboglarkacoach" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="5 3 14 19" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.7c0-.9.3-1.5 1.5-1.5h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.3H8v3h2.6V21z"/></svg></a><a class="soc" href="https://www.instagram.com/kissboglarka_coach/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></p><p>Ha szívesen írnál nekem, küldj egy e-mailt arról, milyen élethelyzetben vagy, vagy miben szeretnél segítséget kapni. Nem kell kész válaszokkal érkezned, elég, ha leírod az első mondatot.</p><p><a class="btn btn-light" href="mailto:kapcsolat@kissboglarkacoach.hu">E-mailt írok</a></p>';
+  sb.innerHTML='<div class="vs-a"><h2>Szívesen inspirálódnál, vagy tanulnál valami újat néhány perc alatt?</h2><p>Közösségi felületeimen rövid videókkal és ingyenes, a gyakorlatban is hasznosítható tanácsokkal várlak. Találkozzunk ott is!</p></div><p style="display:flex;flex-wrap:wrap;gap:12px"><a class="soc" href="https://www.facebook.com/kissboglarkacoach" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="5 3 14 19" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.7c0-.9.3-1.5 1.5-1.5h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.3H8v3h2.6V21z"/></svg></a><a class="soc" href="https://www.instagram.com/kissboglarka_coach/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></p><p>Ha szívesen írnál nekem, küldj egy e-mailt arról, milyen élethelyzetben vagy, vagy miben szeretnél segítséget kapni. Nem kell kész válaszokkal érkezned, elég, ha leírod az első mondatot.</p><p><a class="btn btn-light" href="mailto:kapcsolat@kissboglarkacoach.hu">E-mailt írok</a></p>';
   row.appendChild(sb);row.appendChild(cw);g.appendChild(row);
   var pv=cw.querySelector('.vp'),nx=cw.querySelector('.vn');
   function step(){var it=track.firstElementChild;return it?it.offsetWidth+24:300}
@@ -1202,13 +1209,15 @@ var VIDEOK=[
 </main>
 <main id="page-kapcsolat" data-title="Kiss Boglárka – Kapcsolat" hidden>
 <section style="max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,88px) clamp(20px,4vw,56px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:56px 80px;align-items:stretch">
-<div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px;padding-top:clamp(20px,3vw,36px)">
+<div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding:clamp(20px,3vw,36px) 0">
 <h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(28px,3.2vw,44px);line-height:1.2;letter-spacing:-0.01em;margin-top:-.2em">Ha végigolvastad ezt az oldalt, valószínűleg már régóta foglalkoztat valami.</h1>
-<p style="margin:0;font-size:18px;line-height:1.8;color:#5A4651;max-width:30em" class="kc-c-sec">Nem tudom, mi az.</p>
-<p style="margin:0;font-size:18px;line-height:1.8;color:#5A4651;max-width:30em" class="kc-c-sec">És azt sem, hogy mióta hordozod magaddal.</p>
-<p style="margin:0;font-size:18px;line-height:1.8;color:#5A4651;max-width:30em" class="kc-c-sec">De ha úgy érzed, eljött az ideje, hogy ne egyedül keresd rá a választ, örömmel várlak.</p>
-<p style="margin:12px 0 0;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:clamp(36px,4.4vw,60px);line-height:1.1;color:#8E4A68" class="kc-c-acc">Beszélgessünk.</p>
-<p style="margin:0;font-size:18px;line-height:1.8;color:#5A4651;max-width:30em" class="kc-c-sec">A többit majd ott elkezdjük.</p>
+<div style="display:flex;flex-direction:column;gap:14px">
+<p style="margin:0;font-size:21px;line-height:1.7;color:#5A4651;max-width:none" class="kc-c-sec">Nem tudom, mi az.</p>
+<p style="margin:0;font-size:21px;line-height:1.7;color:#5A4651;max-width:none" class="kc-c-sec">És azt sem, hogy mióta hordozod magaddal.</p>
+<p style="margin:0;font-size:21px;line-height:1.7;color:#5A4651;max-width:none" class="kc-c-sec">De ha úgy érzed, eljött az ideje, hogy ne egyedül keresd rá a választ, örömmel várlak.</p>
+</div>
+<div><p style="margin:0 0 10px;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:clamp(36px,4.4vw,60px);line-height:1.1;color:#8E4A68" class="kc-c-acc">Beszélgessünk.</p>
+<p style="margin:0;font-size:21px;line-height:1.7;color:#5A4651;max-width:none" class="kc-c-sec">A többit majd ott elkezdjük.</p></div>
 </div>
 <div style="flex:1 1 360px;min-width:0;box-sizing:border-box;background:#F3EAE5;border:1px solid #E6DAD3;border-radius:18px;padding:clamp(20px,3vw,36px);display:flex;flex-direction:column;gap:22px" class="kc-bg-sect kc-b-all">
 <div style="position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:14px"><img data-img="kapcsolat" alt="Kiss Boglárka könyvvel a kezében, mosolyogva" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 24%;display:block"></div>
