@@ -862,6 +862,19 @@ main[id^="page-iras-"]>section:first-child{padding-top:clamp(24px,3.5vw,44px)!im
 </body>
 </html>
 <script>
+/* Illusztrációk betöltése: a gyökérmappába feltöltött iras-1.jpg, iras-2.jpg stb. fájlokat keresi (jpg, jpeg, png, webp). Ha nincs kép, az üres hely marad. */
+(function(){
+  var EXT=['jpg','png','jpeg','webp'];
+  document.querySelectorAll('img[data-base]').forEach(function(im){
+    var i=0;
+    function next(){
+      if(i>=EXT.length){var h=im.closest('[data-hide-empty]');if(h)h.remove();else im.remove();return}
+      im.src=im.getAttribute('data-base')+'.'+EXT[i++];
+    }
+    im.addEventListener('error',next);next();
+  });
+})();
+</script><script>
 /* Sötét / világos mód: alapból a telefon beállítását követi, a gombbal kézzel is váltható (a választás megmarad). */
 (function(){
   var d=document.documentElement,b=document.getElementById('themeBtn');if(!b)return;
