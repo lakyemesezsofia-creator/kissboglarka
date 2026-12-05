@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <script>document.documentElement.classList.add("js")</script>
 <script>try{var t=localStorage.getItem("kb-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -646,8 +647,24 @@ html.kb-soon #kb-soon{display:flex;min-height:100vh;box-sizing:border-box;paddin
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) html.kb-soon #kb-soon,html.kb-soon:not([data-theme="light"]) #kb-soon{background:#3A2A33;color:#FBF8F5}html.kb-soon:not([data-theme="light"]) #kb-soon .s-big{color:#E8B0C8}}
 html.kb-soon[data-theme="dark"] #kb-soon{background:#3A2A33;color:#FBF8F5}html.kb-soon[data-theme="dark"] #kb-soon .s-big{color:#E8B0C8}
 </style>
+<script>
+/* HAMAROSAN-OLDAL: ha a SOON értéke true, a látogatók csak a "Hamarosan" feliratot látják.
+   Az előnézethez nyisd meg egyszer: https://kissboglarkacoach.hu/?elo=bogi-elonezet-7391
+   Az éles indításhoz írd át a true-t false-ra (var SOON=false). */
+var SOON=true;
+(function(){try{
+  if(/[?&]elo=bogi-elonezet-7391(&|$)/.test(location.search))localStorage.setItem('kb-preview','1');
+  if(SOON&&localStorage.getItem('kb-preview')!=='1')document.documentElement.classList.add('kb-soon');
+}catch(e){if(SOON)document.documentElement.classList.add('kb-soon')}})();
+</script>
 </head>
 <body data-page="kapcsolat">
+<div id="kb-soon" role="main">
+<p class="s-name">Kiss Boglárka</p>
+<p class="s-role">coach · kommunikációs szakember</p>
+<p class="s-big">Hamarosan érkezem.</p>
+<p class="s-txt">A honlapom készül. Addig is írj nekem: <a href="mailto:kapcsolat@kissboglarkacoach.hu">kapcsolat@kissboglarkacoach.hu</a></p>
+</div>
 
 
 <div style="background:#FBF8F5;color:#3A2A33;font-family:'Montserrat',system-ui,sans-serif;min-height:100vh" class="kc-bg-page kc-c-main">
