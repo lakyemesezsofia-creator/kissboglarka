@@ -693,10 +693,11 @@ window.KB_C=(function(){
   function put(v){try{localStorage.setItem(K,v)}catch(e){}}
   function hide(){if(bn){bn.remove();bn=null}}
   function accept(){put('yes');hide();q.splice(0).forEach(function(f){f()})}
-  function reject(){var was=get();put('no');hide();if(was==='yes')location.reload()}
+  function clr(){try{var h=location.hostname,p=h.split('.').slice(-2).join('.');document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(/^_ga/.test(n)){['',';domain='+h,';domain=.'+h,';domain=.'+p].forEach(function(d){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+d})}})}catch(e){}}
+  function reject(){var was=get();put('no');hide();clr();if(was==='yes')location.reload()}
   function show(){
     if(bn)return;bn=document.createElement('div');bn.id='kbCookie';bn.setAttribute('role','dialog');bn.setAttribute('aria-label','Süti-beállítások');
-    bn.innerHTML='<p>A videók (Facebook) és a térkép (Google) külső sütiket használhatnak. Betöltsük őket? <a href="/adatkezeles">Részletek</a></p><div class="kbc-row"><button type="button" class="kbc-b" data-a="yes">Elfogadom</button><button type="button" class="kbc-b" data-a="no">Nem fogadom el</button></div>';
+    bn.innerHTML='<p>A videók (Facebook), a térkép és a látogatottság-mérés (Google) sütiket használhatnak. Engedélyezed őket? <a href="/adatkezeles">Részletek</a></p><div class="kbc-row"><button type="button" class="kbc-b" data-a="yes">Elfogadom</button><button type="button" class="kbc-b" data-a="no">Nem fogadom el</button></div>';
     bn.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.getAttribute('data-a')==='yes')accept();else reject()});
     document.body.appendChild(bn);
   }
@@ -716,6 +717,8 @@ window.KB_C=(function(){
   return {get:get,onyes:onyes,accept:accept,reject:reject,show:show};
 })();
 </script>
+<script>/* Google Analytics: csak a süti-sávban adott hozzájárulás után indul */window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.KB_C&&window.KB_C.onyes(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-RRPVGBX0BC';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-RRPVGBX0BC',{allow_google_signals:false,allow_ad_personalization_signals:false})});</script>
+
 <a id="stickyCta" class="btn btn-primary sticky-cta" href="/kapcsolat#idopont">Időpontot kérek</a>
 <main id="page-adatkezeles" data-title="Kiss Boglárka – Adatkezelési tájékoztató">
 <section class="legal">
@@ -734,6 +737,7 @@ window.KB_C=(function(){
 <tr><td>Coaching szolgáltatás nyújtása</td><td>név, elérhetőség, egyeztetett időpontok, a munka során megosztott információk</td><td>Szerződés teljesítése</td><td>Szerződés teljesítése (6. cikk (1) b))</td><td>A szerződés megszűnése után 5 évig</td></tr>
 <tr><td>Értesítések küldése (hírlevél)</td><td>név, e-mail-cím, a hozzájárulás ténye és időpontja</td><td>Értesítés új videókról, cikkekről és kedvezményes csoportos programokról</td><td>Hozzájárulás (6. cikk (1) a)); az űrlapon külön, nem kötelező jelölőnégyzettel adhatod meg, és bármikor visszavonhatod</td><td>A hozzájárulás visszavonásáig</td></tr>
 <tr><td>Az oldal megtekintése (technikai adatok)</td><td>IP-cím, böngésző- és eszközadatok</td><td>Az oldal működtetése, biztonsága</td><td>Jogos érdek (6. cikk (1) f))</td><td>A tárhelyszolgáltató szabályai szerint</td></tr>
+<tr><td>Látogatottság-mérés (Google Analytics)</td><td>megtekintett oldalak, az érkezés forrása, eszköz- és böngészőtípus, hozzávetőleges földrajzi hely, süti-azonosító (_ga)</td><td>Az oldal látogatottságának statisztikai elemzése, az oldal fejlesztése</td><td>Hozzájárulásod (GDPR 6. cikk (1) a)), a süti-sávban adhatod meg, és bármikor visszavonhatod</td><td>2 hónap (a Google Analytics beállítása szerint)</td></tr>
 <tr><td>Beállítás a böngészőben</td><td>a téma (világos / sötét) és a süti-hozzájárulás megjegyzése (localStorage)</td><td>Az oldal használhatósága</td><td>Az oldal működéséhez szükséges tárolás</td><td>Amíg a böngészőből nem törlöd</td></tr>
 </table>
 <p>A coaching során megosztott egészségi állapotra vagy más különleges adatra vonatkozó információkat csak a kifejezett hozzájárulásoddal (GDPR 9. cikk (2) a)) kezelem.</p>
@@ -744,6 +748,7 @@ window.KB_C=(function(){
 <li><b>Web3Forms</b>: az időpontkérő űrlap elküldésekor ez a szolgáltatás továbbítja az űrlap tartalmát (név, e-mail-cím, telefonszám, üzenet) az kapcsolat@kissboglarkacoach.hu címre. A továbbítás céljából átmenetileg kezeli az adatokat.</li>
 <li><b>Cloudflare, Inc.</b>: a weboldal kiszolgálása (tárhely, hálózat). A kiszolgálás során technikai adatok (pl. IP-cím) keletkeznek.</li>
 <li><b>GitHub, Inc.</b>: a weboldal forráskódjának tárolása. Személyes adatot a kód nem tartalmaz.</li>
+<li><b>Google Ireland Limited</b> (Google Analytics): a látogatottság-mérés szolgáltatója, csak a hozzájárulásod után.</li>
 <li><b>Rackhost Zrt.</b>: domain-regisztráció.</li>
 <li>Pénzforgalmi szolgáltató (a bankod és az enyém): az előleg átutalása.</li>
 </ul>
@@ -754,13 +759,15 @@ window.KB_C=(function(){
 
 <p>A Zoho Corporation az e-mail-szolgáltatás adatfeldolgozója. Az e-mailek tárolásának helye a Zoho adatközpontjának választásától és a Zoho adatfeldolgozási feltételeitől függ.</p>
 <h2>5. Süti- és külső szolgáltatások</h2>
-<p>Az oldal saját sütiket nem használ, <b>reklám- és követősütiket nem helyez el</b>, látogatásszámlálót vagy elemző eszközt nem működtet. A böngésző helyi tárolójában (localStorage) két adatot tárolok:</p>
+<p>Az oldal saját sütiket nem használ, <b>reklámsütiket nem helyez el</b>. A látogatottság-mérés (Google Analytics) csak a hozzájárulásod után indul el, lásd lent. A böngésző helyi tárolójában (localStorage) két adatot tárolok:</p>
 <table>
 <tr><th>Kulcs</th><th>Mire való</th><th>Meddig őrződik</th></tr>
 <tr><td>kb-theme</td><td>A kiválasztott téma (világos / sötét) megjegyzése</td><td>Amíg a böngészőből nem törlöd</td></tr>
-<tr><td>kb-consent</td><td>A külső tartalmakra (videók, térkép) adott hozzájárulásod vagy elutasításod megjegyzése</td><td>Amíg a böngészőből nem törlöd, vagy a „Süti-beállítások” linken meg nem változtatod</td></tr>
+<tr><td>kb-consent</td><td>A külső tartalmakra és a látogatottság-mérésre (videók, térkép, Google Analytics) adott hozzájárulásod vagy elutasításod megjegyzése</td><td>Amíg a böngészőből nem törlöd, vagy a „Süti-beállítások” linken meg nem változtatod</td></tr>
 </table>
 <p>Ezek nem tartalmaznak személyes azonosítót, és nem kerülnek továbbításra. Bármikor törölheted őket a böngésző beállításaiban.</p>
+<h3>Látogatottság-mérés (Google Analytics 4)</h3>
+<p>A süti-sávban az „Elfogadom” gombbal engedélyezheted a Google Analytics 4 használatát (szolgáltató: Google Ireland Limited). Ennek során a Google sütiket (_ga, _ga_…) helyez el, és statisztikát készít arról, hogy az oldal mely részeit nézik meg, honnan érkeznek a látogatók, és milyen eszközről. A Google Signals és a hirdetési funkciók ki vannak kapcsolva, az adatokat reklám célra nem használom. Az adatok megőrzési ideje 2 hónap. Jogalap: hozzájárulás (GDPR 6. cikk (1) a)). Ha nem fogadod el, a mérés nem indul el. A hozzájárulást bármikor visszavonhatod a lábléc „Süti-beállítások” linkjén (a „Nem fogadom el” gombbal), ilyenkor a Google Analytics sütijeit is törlöm a böngésződből. Az adattovábbítás az EGT-n kívülre a 4. pontban leírtak szerint történik.</p>
 <h3>Google Fonts</h3>
 <p>Az oldal betűtípusait a Google szervereiről tölti be a böngésződ, ilyenkor az IP-címed a Google-hoz kerül. Jogalap: jogos érdek (GDPR 6. cikk (1) f)).</p>
 <h3>Beágyazott videók (Facebook / Meta, YouTube, Vimeo)</h3>
