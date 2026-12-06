@@ -767,16 +767,16 @@ var VIDEOK=[
         im.onload=function(){go.classList.add('has-img')};
         go.insertBefore(im,go.firstChild);im.onerror()})(i+1);
       var loaded=false;
-      /* Mobilon és érintőképernyőn a videó csak kattintásra tölt be (gyorsabb oldal, nincs felugró Facebook-ablak). Gépen hozzájárulás után is csak akkor, amikor a videó a képernyő közelébe ér. */
+      /* Hozzájárulás után a videó csak akkor töltődik be, amikor a képernyő közelébe ér (gyorsabb oldal), mobilon és gépen egyaránt. Hozzájárulás nélkül a lejátszás gombra kattintva tölt be. */
       var MOB=window.matchMedia&&matchMedia('(max-width:820px),(pointer:coarse)').matches;
       function lazyLoad(){
         if(loaded)return;
         if(!('IntersectionObserver' in window)){load();return}
-        var io=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){io.disconnect();load()}},{rootMargin:'200px'});
+        var io=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){io.disconnect();load()}},{rootMargin:(MOB?'100px':'200px')});
         io.observe(f);
       }
       f.appendChild(go);
-      if(!MOB)KB_C.onyes(lazyLoad);
+      KB_C.onyes(lazyLoad);
       function load(){
       if(loaded)return;loaded=true;if(go.parentNode)go.remove();
       var ifr=document.createElement('iframe');ifr.src=inf.src;ifr.title=v.cim||'Videó';ifr.loading='lazy';
